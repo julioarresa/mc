@@ -1,0 +1,19 @@
+.formula { margin: 1rem 0; padding: 1rem 1.2rem; border: 1px solid #b6ced2; border-radius: 9px; background: #e8eff2; font-size: 1.1rem; font-weight: 650; overflow-wrap: anywhere; }
+.trap { border-left: 3px solid var(--ember); background: var(--warm); padding: .8rem 1rem; }
+.lab { padding: 1.2rem; margin: 1.5rem 0; border: 1px solid #b6ced2; border-radius: 10px; background: #f5f9f9; }
+.lab h3 { margin-top: 0; }
+.lab label { display: block; font-size: .95rem; }
+.lab input[type=range] { display: block; width: 100%; margin: .5rem 0 1.1rem; accent-color: var(--forest); }
+.lab-result { padding: .85rem 1rem; border-radius: 7px; background: var(--mint); font-variant-numeric: tabular-nums; }
+.calc-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+.calc-grid input, .calc-grid select { display: block; width: 100%; margin-top: .3rem; padding: .5rem; color: var(--ink); border: 1px solid var(--line); border-radius: 6px; background: white; }
+.calc-grid button { justify-self: start; }
+.index a, .sidebar p, .note, .intro p, .tabs button, .toggle { font-size: .875rem; }
+.brand small, .overline { font-size: .8125rem; letter-spacing: .07em; }
+.home-link { color: #e6edcf; }
+#study .source { font-size: .875rem; }
+.essential .overline { margin-bottom: .3rem; }
+.data-table { max-width: 100%; overflow-x: auto; }
+.formula sub { font-size: .75em; }
+@media (max-width: 550px) { .lab { padding: .85rem; } .calc-grid { grid-template-columns: 1fr; } .tabs button { padding: .5rem .2rem; } .top { flex-wrap: wrap; padding: 1rem; } .top .brand b { font-size: 1.1rem; } }
+@media print { .lab { display: none; } .formula, .trap { break-inside: avoid; } }
