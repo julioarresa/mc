@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#23483f">
-  <meta name="description" content="Tema 8 de bomberos. Atrapamientos, ángulos, planes de extracción y herramientas, con resumen, 36 tarjetas, 36 preguntas y las páginas del temario.">
+  <meta name="description" content="Tema 8 de bomberos. Seguridad, vehículos, estabilización y extracción, con 30 bloques, 90 tarjetas, 90 preguntas y las páginas del temario.">
   <title>Excarcelación · Cuaderno de estudio</title>
   <link rel="stylesheet" href="industriales-assets/cuaderno.css">
   <link rel="stylesheet" href="cuaderno-assets/tema.css">
@@ -13,6 +13,7 @@
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 12px;
+      margin-top: 12px;
     }
     #images .gallery a {
       display: block;
@@ -45,7 +46,7 @@
   <div class="workspace">
     <aside class="sidebar">
       <h2>Tu recorrido</h2>
-      <div class="progress" role="progressbar" aria-label="Bloques repasados" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0"><span id="progressbar"></span></div>
+      <div class="progress" role="progressbar" aria-label="Bloques repasados" aria-valuemin="0" aria-valuemax="30" aria-valuenow="0"><span id="progressbar"></span></div>
       <p id="progresslabel" aria-live="polite">Empieza por un bloque</p>
       <nav id="index" class="index" aria-label="Índice del resumen"></nav>
       <div class="help"><p>Marca cada bloque cuando puedas explicarlo sin mirar. El progreso se guarda en este navegador.</p></div>
@@ -54,8 +55,8 @@
       <div class="intro">
         <div>
           <h1>Tema 8 · Excarcelación</h1>
-          <p>Identifica el atrapamiento, compara las vías de extracción y repasa los planes y las herramientas de rescate.</p>
-          <p>12 bloques de estudio, 36 tarjetas y 36 preguntas con explicación.</p>
+          <p>Repasa la seguridad de la escena, los riesgos de cada vehículo, la estabilización y los planes de extracción.</p>
+          <p>30 bloques de estudio, 90 tarjetas y 90 preguntas con explicación.</p>
         </div>
       </div>
       <div class="toolbar">
@@ -77,6 +78,372 @@
       <div id="study" class="view" role="tabpanel" aria-labelledby="tab-study">
         <p class="empty" id="noresults" role="status" hidden>Sin coincidencias. Prueba con «vuelco», «90°» o «cojines».</p>
 
+        <section id="proteccion-equipo" data-title="Protección personal y manejo">
+          <div class="sectiontop"><span class="source">Temario · pp. 4–5</span></div>
+          <h2>Protege al equipo y controla la herramienta</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>El temario reúne <b>casco, gafas y pantalla facial, guantes, ropa de protección y botas de seguridad</b>. El corte de vidrio u otros materiales que liberan partículas requiere valorar la protección respiratoria según el procedimiento del servicio.</div>
+          <div class="extra">
+            <p>La pantalla protege la cara y las gafas protegen los ojos frente a partículas que pueden entrar por los bordes. Durante la maniobra, controla las piezas que se puedan proyectar y mantén el cuerpo fuera del espacio donde la herramienta podría atraparlo contra el vehículo.</p>
+            <p>Transporta el equipo por sus agarres. Una manguera con cortes, abrasión, estrangulamiento, quemaduras o deterioro químico se retira de servicio. Las herramientas en espera se dejan en el área de material y en posición segura.</p>
+          </div>
+          <details class="recall"><summary>¿Qué protección ocular cita la p. 4 junto a la pantalla facial?</summary><p>Gafas de seguridad o monogafas.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/4.webp" target="_blank" rel="noopener">Seguridad personal, p. 4 ↗</a>
+            <a href="excarcelacion-assets/paginas/5.webp" target="_blank" rel="noopener">Manejo del equipo, p. 5 ↗</a>
+          </div></details>
+        </section>
+
+        <section id="herramientas-hidraulicas" data-title="Herramientas hidráulicas">
+          <div class="sectiontop"><span class="source">Temario · pp. 6–10 y apuntes</span></div>
+          <h2>Cortar, separar y empujar</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>La <b>cizalla</b> corta, el <b>separador</b> separa, comprime o tracciona con accesorios, la <b>combinada</b> corta y separa, y el <b>cilindro telescópico</b> empuja para desplazar elementos.</div>
+          <div class="extra">
+            <p>El separador necesita buen contacto de las puntas. Para la cizalla, el impreso ilustra el trabajo perpendicular al material y cerca de la entalladura de las cuchillas. El cilindro de separación o <b>RAM</b> transmite carga a los dos puntos de apoyo. Si la herramienta pierde agarre, se detiene la maniobra y se revisa el apoyo.</p>
+            <p>Los apuntes citan EN 13204, bombas manuales y motorizadas, y comparan la doble línea convencional con CORE. En CORE el conducto interior lleva aceite a alta presión hacia la herramienta y el exterior devuelve aceite a baja presión a la bomba.</p>
+            <p class="caution">En CORE, Holmatro publica máximos de trabajo de <b>720 bar</b> en el conducto interior y <b>25 bar</b> en el exterior, con factor de seguridad 4:1. En la hoja manuscrita figura 725 bar en la ida. Para la ficha del equipo, toma la cifra del fabricante.</p>
+            <p>Las cunas y los puntales pertenecen a la estabilización. La capacidad de sostener carga y la de elevarla se especifican por separado en la ficha del equipo.</p>
+          </div>
+          <details class="recall"><summary>¿Por dónde va el retorno en una manguera CORE y qué presión máxima de trabajo indica Holmatro?</summary><p>Por el conducto exterior, con un máximo de trabajo de 25 bar.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/6.webp" target="_blank" rel="noopener">Funciones del separador, p. 6 ↗</a>
+            <a href="excarcelacion-assets/paginas/7.webp" target="_blank" rel="noopener">Apoyos y cizallas, p. 7 ↗</a>
+            <a href="excarcelacion-assets/paginas/8.webp" target="_blank" rel="noopener">Corte con cizalla, p. 8 ↗</a>
+            <a href="excarcelacion-assets/paginas/9.webp" target="_blank" rel="noopener">Combinada y RAM, p. 9 ↗</a>
+            <a href="excarcelacion-assets/paginas/10.webp" target="_blank" rel="noopener">Apoyo del cilindro telescópico, p. 10 ↗</a>
+            <a href="excarcelacion-assets/paginas/apuntes-herramientas.webp" target="_blank" rel="noopener">Apuntes sobre herramientas ↗</a>
+            <a href="https://www.holmatro.com/rescue/innovations/core-technology/" target="_blank" rel="noopener">Holmatro · Tecnología CORE ↗</a>
+          </div></details>
+        </section>
+
+        <section id="bombas" data-title="Bombas, mangueras y autonomía">
+          <div class="sectiontop"><span class="source">Temario · pp. 11–13</span></div>
+          <h2>Cómo llega la presión a la herramienta</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>La bomba alimenta la herramienta a <b>alta presión</b> y recibe el aceite por el retorno de <b>baja presión</b>. En la doble línea hay dos mangueras. En CORE el conducto de ida va dentro del retorno.</div>
+          <div class="extra">
+            <ul>
+              <li><b>Manual o de pedal.</b> El temario la presenta como reserva o para lugares donde una motorizada resulte inadecuada.</li>
+              <li><b>Motorizada ligera.</b> Su portabilidad facilita el acceso a lugares alejados del vehículo de rescate.</li>
+              <li><b>Múltiple.</b> El impreso describe conjuntos capaces de alimentar a la vez dos o más herramientas, según configuración.</li>
+              <li><b>Herramienta autónoma.</b> Lleva su propia fuente de energía, por ejemplo una batería. Puede ser útil donde resulte difícil tender mangueras.</li>
+            </ul>
+            <p>El color de las líneas en sistemas de doble manguera depende de la marca. Las conexiones, presiones y límites de inclinación se consultan en el manual del equipo concreto.</p>
+          </div>
+          <details class="recall"><summary>¿Cuál es la diferencia entre ida y retorno en un circuito hidráulico de rescate?</summary><p>La ida lleva aceite a alta presión de la bomba a la herramienta. El retorno lleva aceite de vuelta a baja presión.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/11.webp" target="_blank" rel="noopener">Bombas manuales y ligeras, p. 11 ↗</a>
+            <a href="excarcelacion-assets/paginas/12.webp" target="_blank" rel="noopener">Bombas múltiples y mangueras, p. 12 ↗</a>
+            <a href="excarcelacion-assets/paginas/13.webp" target="_blank" rel="noopener">CORE y herramientas autónomas, p. 13 ↗</a>
+          </div></details>
+        </section>
+
+        <section id="apuntalamiento" data-title="Bloques, cuñas y puntales">
+          <div class="sectiontop"><span class="source">Temario · pp. 14–16</span></div>
+          <h2>Elevar una carga y sostenerla son tareas distintas</h2>
+          <div class="essential"><div class="overline">Lo esencial</div><b>Bloques y cuñas</b> ocupan el espacio entre el vehículo y el terreno. Los <b>puntales</b> aportan apoyo. El <b>cojín</b> produce elevación y, según el impreso, esa elevación se acompaña con apoyo mecánico progresivo.</div>
+          <div class="extra">
+            <p>Los bloques pueden ser de madera o polietileno. La cuña permite ajustar la altura y mejorar el contacto. El manual describe puntales mecánicos, neumáticos e hidráulicos. En cada caso cuentan la base, la superficie de contacto y la capacidad del conjunto.</p>
+            <p>El impreso cita los cojines de baja presión para recorridos de elevación mayores y los de alta presión para espacios de inserción reducidos. Consulta el bloque de cojines para relacionar presión, superficie efectiva y fuerza.</p>
+          </div>
+          <details class="recall"><summary>¿Qué material mantiene el apoyo mientras se gana altura con un cojín?</summary><p>El apuntalamiento mecánico con bloques y cuñas, adaptado a la carga y al terreno.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/14.webp" target="_blank" rel="noopener">Bloques, cuñas y cojines, p. 14 ↗</a>
+            <a href="excarcelacion-assets/paginas/15.webp" target="_blank" rel="noopener">Tipos de cojín y puntales, p. 15 ↗</a>
+            <a href="excarcelacion-assets/paginas/16.webp" target="_blank" rel="noopener">Ejemplos de apuntalamiento, p. 16 ↗</a>
+          </div></details>
+        </section>
+
+        <section id="cojines" data-title="Cojines neumáticos">
+          <div class="sectiontop"><span class="source">Temario · pp. 14–15 y apuntes</span></div>
+          <h2>Presión, superficie de apoyo y altura</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>La fuerza de elevación depende de la <b>presión</b> y de la <b>superficie efectiva de contacto</b>. En un cojín convencional, esa superficie disminuye al abombarse. Según los apuntes, apilar busca ganar altura y colocar en paralelo permite repartir la elevación.</div>
+          <div class="extra">
+            <p>El temario da <b>0,5–1 bar</b> para los cojines de baja presión que describe. En los de alta presión, la menor altura inicial facilita la inserción. Las cifras de fuerza y altura corresponden a modelos y configuraciones de contacto concretos.</p>
+            <p>En el croquis neumático, la botella suministra aire, el manorreductor regula la presión y la consola de mando controla el inflado. La presión de la botella y la de trabajo del cojín son datos distintos.</p>
+            <p>La hoja compara dos cojines convencionales en serie con los planos apilables. Como ejemplo de equipo específico, Holmatro indica <b>12 bar</b> y hasta <b>tres unidades</b> para su serie Stack Bags. La configuración, la presión y la carga admitidas se consultan en la ficha del modelo disponible.</p>
+          </div>
+          <details class="recall"><summary>Si disminuye la superficie de contacto a igual presión, ¿qué ocurre con la fuerza de elevación?</summary><p>Disminuye, porque la fuerza depende de la superficie efectiva sobre la que actúa la presión.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/14.webp" target="_blank" rel="noopener">Cojines y apoyo mecánico, p. 14 ↗</a>
+            <a href="excarcelacion-assets/paginas/15.webp" target="_blank" rel="noopener">Cojines de alta y baja presión, p. 15 ↗</a>
+            <a href="excarcelacion-assets/paginas/apuntes-herramientas.webp" target="_blank" rel="noopener">Apuntes sobre cojines ↗</a>
+            <a href="https://www.holmatro.com/rescue/innovations/stack-bags-12-bar/" target="_blank" rel="noopener">Holmatro · Stack Bags de 12 bar ↗</a>
+          </div></details>
+        </section>
+
+        <section id="mantenimiento" data-title="Revisión tras el uso">
+          <div class="sectiontop"><span class="source">Temario · pp. 16–17</span></div>
+          <h2>Comprueba bomba, mangueras y herramienta</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>Tras el uso, comprueba <b>niveles y daños</b> en la bomba, <b>cubierta y acoples</b> de las mangueras, y <b>cuchillas, puntas y mando</b> de la herramienta. Limpia las conexiones y coloca sus tapones.</div>
+          <div class="extra">
+            <p>El temario también recoge contaminantes o dobleces de la manguera y el estado de los dispositivos antirretorcimiento. Las posiciones de almacenamiento del separador, la cizalla y el cilindro son diferentes. El fabricante indica cómo dejar cada herramienta segura y sin presión.</p>
+          </div>
+          <details class="recall"><summary>¿Qué compruebas en la cubierta de una manguera tras el uso?</summary><p>Cortes, abrasiones, dobleces y otros signos de deterioro o contaminación.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/16.webp" target="_blank" rel="noopener">Bombas y mangueras, p. 16 ↗</a>
+            <a href="excarcelacion-assets/paginas/17.webp" target="_blank" rel="noopener">Herramientas, p. 17 ↗</a>
+          </div></details>
+        </section>
+
+        <section id="seguridad" data-title="Seguridad del automóvil">
+          <div class="sectiontop"><span class="source">Temario · p. 61</span></div>
+          <h2>Antes, durante y después del impacto</h2>
+          <div class="essential"><div class="overline">Lo esencial</div><b>Primaria o activa</b> para evitar el siniestro. <b>Secundaria o pasiva</b> para limitar las lesiones durante el impacto. <b>Terciaria</b> para reducir las consecuencias después del impacto.</div>
+          <div class="extra">
+            <ul>
+              <li><b>Primaria.</b> Frenos, ABS y control de estabilidad (ESP).</li>
+              <li><b>Secundaria.</b> Cinturón, pretensor, airbag y reposacabezas.</li>
+              <li><b>Terciaria.</b> Actuación coordinada de bomberos, policía y sanitarios. La disponibilidad de hojas de rescate también facilita la intervención posterior al impacto.</li>
+            </ul>
+          </div>
+          <details class="recall"><summary>¿A qué nivel pertenecen el ABS, el pretensor y la intervención de bomberos?</summary><p>Primaria, secundaria y terciaria, respectivamente.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/61.webp" target="_blank" rel="noopener">Temario, p. 61 ↗</a>
+            <a href="https://www.euroncap.com/press-media/euro-ncap-improves-tertiary-safety-by-introducing-a-mobile-app-for-first-responders-in-europe/" target="_blank" rel="noopener">Euro NCAP · Seguridad terciaria ↗</a>
+          </div></details>
+        </section>
+
+        <section id="carroceria" data-title="Carrocería, pilares y cristales">
+          <div class="sectiontop"><span class="source">Temario · pp. 17–18, 22, 33</span></div>
+          <h2>Identifica dónde actúan los refuerzos</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>En el esquema de un turismo, el <b>pilar A</b> enmarca el parabrisas, el <b>B</b> se sitúa en la zona central lateral y el <b>C</b> hacia la parte trasera. Aceros de alta resistencia, barras laterales y cristales laminados condicionan la apertura de huecos.</div>
+          <div class="extra">
+            <p>El temario señala refuerzos alrededor del tablero, los pasos de rueda y los montantes. El acero al boro y otros materiales de alta resistencia pueden exigir herramientas adecuadas y cambiar la zona prevista de trabajo. Al comunicar la maniobra usa referencias inequívocas, como lado del conductor y lado del acompañante.</p>
+            <p>El vidrio templado se fragmenta al romperse. En el laminado, la lámina intermedia retiene fragmentos y modifica el método de retirada. Identifica el acristalamiento y protege a ocupantes y operadores antes de intervenir.</p>
+          </div>
+          <details class="recall"><summary>¿Qué pilar queda entre las puertas delantera y trasera en el esquema de un turismo?</summary><p>El pilar B.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/18.webp" target="_blank" rel="noopener">Refuerzos y materiales, p. 18 ↗</a>
+            <a href="excarcelacion-assets/paginas/22.webp" target="_blank" rel="noopener">Terminología de la carrocería, p. 22 ↗</a>
+            <a href="excarcelacion-assets/paginas/33.webp" target="_blank" rel="noopener">Protección y gestión de cristales, p. 33 ↗</a>
+          </div></details>
+        </section>
+
+        <section id="retencion" data-title="Airbags, pretensores y ROPS">
+          <div class="sectiontop"><span class="source">Temario · pp. 19–22</span></div>
+          <h2>Localiza los sistemas de seguridad pasiva</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>Localiza <b>airbags, infladores y pretensores</b> en la hoja de rescate. En un airbag de dos etapas puede quedar una etapa pendiente tras el despliegue. Los <b>ROPS</b> son sistemas de protección frente al vuelco con una zona de despliegue propia.</div>
+          <div class="extra">
+            <p>Los frontales suelen aparecer en volante y tablero. Los laterales pueden ir en puertas, asientos y largueros del techo. Bajo los revestimientos de asientos y pilares puede haber sensores, infladores, pretensores o refuerzos. Comprueba qué contiene la zona prevista antes de intervenir.</p>
+            <p>El ejemplo de ROPS del temario corresponde a un descapotable con arcos que se despliegan cerca de los reposacabezas. La batería auxiliar también puede estar fuera del vano motor. Su localización y los tiempos de descarga dependen del vehículo.</p>
+          </div>
+          <details class="recall"><summary>¿Qué riesgo puede persistir tras desplegarse un airbag de dos etapas?</summary><p>Una segunda etapa puede quedar sin activar. La hoja del modelo indica componentes y zonas de despliegue.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/19.webp" target="_blank" rel="noopener">Airbags frontales, p. 19 ↗</a>
+            <a href="excarcelacion-assets/paginas/20.webp" target="_blank" rel="noopener">Airbags y pretensores, p. 20 ↗</a>
+            <a href="excarcelacion-assets/paginas/21.webp" target="_blank" rel="noopener">Batería y componentes ocultos, p. 21 ↗</a>
+            <a href="excarcelacion-assets/paginas/22.webp" target="_blank" rel="noopener">Sistemas ROPS, p. 22 ↗</a>
+          </div></details>
+        </section>
+
+        <section id="propulsion" data-title="Eléctricos, híbridos y enchufables">
+          <div class="sectiontop"><span class="source">Temario · pp. 19, 23–24, 26</span></div>
+          <h2>Reconoce qué mueve el vehículo</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>El <b>vehículo eléctrico</b> del esquema emplea tracción eléctrica. El <b>híbrido</b> combina motor térmico y eléctrico. El <b>híbrido enchufable</b> añade una toma de carga externa. El silencio del motor térmico puede coexistir con la tracción habilitada.</div>
+          <div class="extra">
+            <p>En los dibujos se distinguen motor eléctrico, generador, batería de tracción e inversor. El inversor adapta la corriente continua de la batería a la alterna del motor en la configuración ilustrada. Durante la regeneración, la electrónica de potencia permite recargar la batería.</p>
+            <p>Identifica el vehículo con la ficha de su variante. La toma de carga, las indicaciones del cuadro y los distintivos son pistas que pueden faltar o quedar ocultas tras el choque.</p>
+          </div>
+          <details class="recall"><summary>¿Qué diferencia al híbrido enchufable del híbrido convencional en el esquema?</summary><p>El enchufable puede cargar la batería de tracción desde una toma externa.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/19.webp" target="_blank" rel="noopener">Riesgo de movimiento silencioso, p. 19 ↗</a>
+            <a href="excarcelacion-assets/paginas/23.webp" target="_blank" rel="noopener">Tipos de propulsión, p. 23 ↗</a>
+            <a href="excarcelacion-assets/paginas/24.webp" target="_blank" rel="noopener">Inversor y componentes, p. 24 ↗</a>
+          </div></details>
+        </section>
+
+        <section id="alta-tension" data-title="Alta tensión y batería auxiliar">
+          <div class="sectiontop"><span class="source">Temario · pp. 25–27</span></div>
+          <h2>La energía almacenada sigue dentro de la batería</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>Separa <b>batería de tracción</b>, <b>cableado naranja de alta tensión</b> y <b>batería auxiliar</b>. La ubicación, la desconexión y los puntos de apoyo seguros son específicos del modelo. El paquete conserva energía tras el aislamiento del circuito.</div>
+          <div class="extra">
+            <p>El impreso cita baterías bajo el piso, en la zona trasera o junto a los asientos, además de ejemplos en techo de autobús o laterales del chasis de camión. Son ejemplos de ubicación. Para planificar el acceso y la estabilización, usa la hoja del vehículo y evita los componentes de alta tensión.</p>
+            <p>La ficha puede señalar un interruptor de servicio o un dispositivo específico de los intervinientes. Los ejemplos de tensión y descarga de condensadores del temario corresponden a modelos concretos. Los tiempos se toman de la ficha vigente y un cable naranja se trata como energizado.</p>
+            <p>Una batería dañada puede presentar fuga térmica, gases peligrosos y riesgo de reignición. La guía de emergencia del fabricante desarrolla esos riesgos y los procedimientos propios del modelo.</p>
+          </div>
+          <details class="recall"><summary>¿Qué diferencia hay entre aislar el circuito y descargar el paquete de batería?</summary><p>El aislamiento interrumpe el intercambio con el resto del vehículo. Las celdas del paquete conservan energía.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/25.webp" target="_blank" rel="noopener">Batería de tracción, p. 25 ↗</a>
+            <a href="excarcelacion-assets/paginas/26.webp" target="_blank" rel="noopener">Cableado y batería auxiliar, p. 26 ↗</a>
+            <a href="excarcelacion-assets/paginas/27.webp" target="_blank" rel="noopener">Riesgos y ubicaciones, p. 27 ↗</a>
+            <a href="https://www.euroncap.com/media/85830/euro-ncap-protocol-post-crash-v10.pdf#page=15" target="_blank" rel="noopener">Euro NCAP · Dispositivos de desactivación y fuga térmica ↗</a>
+            <a href="https://www.tesla.com/sites/default/files/downloads/Model_3_Emergency_Response_Guide_en.pdf#page=11" target="_blank" rel="noopener">Tesla · Ejemplo de energía residual en Model 3 ↗</a>
+          </div></details>
+        </section>
+
+        <section id="combustibles-gas" data-title="GLP, GNC y GNL">
+          <div class="sectiontop"><span class="source">Temario · pp. 27–30</span></div>
+          <h2>Distingue el combustible y cómo se almacena</h2>
+          <div class="essential"><div class="overline">Lo esencial</div><b>GLP</b> es gas licuado del petróleo, principalmente propano y butano. <b>GNC</b> es gas natural comprimido a alta presión. <b>GNL</b> es gas natural licuado a temperatura criogénica. El gas natural es principalmente metano.</div>
+          <div class="extra">
+            <div class="data-table"><table>
+              <thead><tr><th scope="col">Combustible</th><th scope="col">Almacenamiento</th><th scope="col">Ejemplo del impreso</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">GLP</th><td>Licuado a presión en depósito metálico.</td><td>Depósito toroidal en el hueco de la rueda de repuesto.</td></tr>
+                <tr><th scope="row">GNC</th><td>Gas comprimido en cilindros resistentes.</td><td>Unos 200 bar en los ejemplos del temario.</td></tr>
+                <tr><th scope="row">GNL</th><td>Líquido criogénico en depósito aislado.</td><td>En torno a −161 °C según el impreso.</td></tr>
+              </tbody>
+            </table></div>
+            <p>El vapor de GLP tiende a acumularse en zonas bajas. El metano a temperatura ambiente es más ligero que el aire. Un escape criogénico de GNL puede producir vapores inicialmente fríos y densos.</p>
+          </div>
+          <details class="recall"><summary>¿Cuál de los tres se guarda como gas comprimido y cuál como líquido criogénico?</summary><p>El GNC se guarda como gas comprimido y el GNL como líquido criogénico.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/27.webp" target="_blank" rel="noopener">Tipos de gas y GLP, p. 27 ↗</a>
+            <a href="excarcelacion-assets/paginas/28.webp" target="_blank" rel="noopener">Gas natural y tipos de propulsión, p. 28 ↗</a>
+            <a href="excarcelacion-assets/paginas/29.webp" target="_blank" rel="noopener">Depósitos de GLP y GNC, p. 29 ↗</a>
+            <a href="excarcelacion-assets/paginas/30.webp" target="_blank" rel="noopener">Depósito de GNL, p. 30 ↗</a>
+            <a href="https://agilityfs.freshdesk.com/support/solutions/articles/65000182244-enp-084-first-responder-guide-cng-and-lng-vehicle-fuel-systems" target="_blank" rel="noopener">Hexagon Agility · Guía de GNC y GNL ↗</a>
+            <a href="https://cameochemicals.noaa.gov/chemical/3757" target="_blank" rel="noopener">NOAA · Comportamiento del vapor de GNL ↗</a>
+          </div></details>
+        </section>
+
+        <section id="sistemas-gas" data-title="Circuito de gas y dispositivos de seguridad">
+          <div class="sectiontop"><span class="source">Temario · pp. 28–31</span></div>
+          <h2>Del depósito al motor</h2>
+          <div class="essential"><div class="overline">Lo esencial</div><b>Bi-fuel</b> alterna combustibles. <b>Dual fuel</b> puede emplearlos a la vez. Identifica depósito, boca de llenado, canalización, regulador e inyectores. Los dispositivos de alivio pueden liberar gas a presión y crear una llama dirigida en un incendio.</div>
+          <div class="extra">
+            <p>En el ejemplo bi-fuel el conmutador selecciona gasolina o gas. En el dual fuel de vehículo pesado se combina gas con diésel. Un vehículo exclusivo funciona solo con el gas indicado. El reductor-vaporizador baja la presión y vaporiza el GLP del sistema descrito. El regulador de GNC reduce la presión.</p>
+            <p>El impreso ilustra el alivio por presión en GLP y por temperatura en GNC. La posición del vehículo y la distribución del calor influyen en la respuesta del depósito. Las configuraciones y límites corresponden a la ficha de cada sistema.</p>
+          </div>
+          <details class="recall"><summary>¿Qué hace el conmutador en el ejemplo bi-fuel?</summary><p>Permite seleccionar gasolina o gas como combustible.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/28.webp" target="_blank" rel="noopener">Bi-fuel y dual fuel, p. 28 ↗</a>
+            <a href="excarcelacion-assets/paginas/30.webp" target="_blank" rel="noopener">Regulación e inyección, p. 30 ↗</a>
+            <a href="excarcelacion-assets/paginas/31.webp" target="_blank" rel="noopener">Dispositivos de seguridad, p. 31 ↗</a>
+            <a href="https://www.usfa.fema.gov/blog/tactics-for-responding-to-alternative-fuel-vehicle-incidents/" target="_blank" rel="noopener">US Fire Administration · Riesgos de combustibles alternativos ↗</a>
+          </div></details>
+        </section>
+
+        <section id="hojas-rescate" data-title="Hojas de rescate">
+          <div class="sectiontop"><span class="source">Temario · p. 63</span></div>
+          <h2>Qué localiza la hoja de rescate</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>La hoja de rescate del <b>modelo y variante del vehículo</b> ubica elementos de retención, refuerzos estructurales y fuentes de energía. En alta tensión distingue <b>batería, cable, componente y punto de desconexión</b>.</div>
+          <div class="extra">
+            <ul>
+              <li><b>Retención y protección.</b> Airbags, generadores de gas, pretensores, unidades de control y protección antivuelco activa.</li>
+              <li><b>Estructura.</b> Refuerzos y componentes que condicionan el acceso.</li>
+              <li><b>Energía y almacenamiento.</b> Batería, depósito de combustible, depósito de gas y válvula de seguridad, además de los elementos de alto voltaje.</li>
+            </ul>
+            <p>Euro NCAP utiliza el formato ISO 17840 en su protocolo poscolisión. Euro Rescue reúne fichas de modelos para los equipos de intervención.</p>
+          </div>
+          <details class="recall"><summary>¿Qué cuatro elementos de alto voltaje aparecen en la tabla de símbolos?</summary><p>Componente, cable, punto de desconexión y batería de alto voltaje.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/63.webp" target="_blank" rel="noopener">Simbología del temario, p. 63 ↗</a>
+            <a href="https://www.euroncap.com/media/85830/euro-ncap-protocol-post-crash-v10.pdf#page=6" target="_blank" rel="noopener">Protocolo poscolisión de Euro NCAP ↗</a>
+          </div></details>
+        </section>
+
+        <section id="escena" data-title="Reconocimiento y zonas de trabajo">
+          <div class="sectiontop"><span class="source">Temario · pp. 32–33</span></div>
+          <h2>Mantén despejada el área de trabajo</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>La p. 32 describe un <b>círculo interior de 3–5 m</b> y un <b>círculo exterior de 5–10 m</b> como referencias del esquema. Coloca el material en el borde del área de acción y las piezas retiradas fuera del círculo exterior.</div>
+          <div class="extra">
+            <p>El reconocimiento busca tráfico, terreno inestable, derrames, cables, riesgos de incendio y otras víctimas, también alrededor y debajo de los vehículos. Se transmite lo observado al mando y se mantiene el contacto con la víctima hasta el relevo. Los perímetros se adaptan al entorno y a sus riesgos.</p>
+            <p>El temario presenta la protección contra incendios y el control del encendido como parte de asegurar la escena. La identificación del tipo de propulsión y la hoja de rescate orientan la gestión de la energía. Antes de trabajar en el vidrio se protege el habitáculo.</p>
+          </div>
+          <div class="story extra">
+            <div class="overline">Casillero · 3, 5 y 10 m</div>
+            <p>El <b>Humo (3)</b> queda en el área de acción hasta la <b>Ola (5)</b>. De la Ola al <b>Toro (10)</b> está el círculo exterior del esquema impreso.</p>
+          </div>
+          <details class="recall"><summary>¿Dónde quedan el material en espera y las piezas ya retiradas?</summary><p>El material queda en el borde del área de trabajo. Las piezas retiradas van a un depósito fuera del círculo exterior.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/32.webp" target="_blank" rel="noopener">Zonas y reconocimiento, p. 32 ↗</a>
+            <a href="excarcelacion-assets/paginas/33.webp" target="_blank" rel="noopener">Protección de ocupantes y cristales, p. 33 ↗</a>
+          </div></details>
+        </section>
+
+        <section id="estabilizacion-vehiculo" data-title="Estabilización según la posición">
+          <div class="sectiontop"><span class="source">Temario · pp. 34–37</span></div>
+          <h2>Sobre ruedas, de costado o sobre el techo</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>En el ejemplo sobre ruedas se calzan las ruedas y se prevén <b>tres apoyos como mínimo, cuatro si es posible</b>. Sobre un costado o invertido, cambian los puntos de apoyo y el apuntalamiento. Comprueba la estabilidad tras cada cambio de carga o geometría.</div>
+          <div class="extra">
+            <div class="data-table"><table>
+              <thead><tr><th scope="col">Posición en las láminas</th><th scope="col">Qué hay que reconocer</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Sobre ruedas</th><td>Cuñas en las ruedas y apoyos de estabilización entre carrocería y suelo.</td></tr>
+                <tr><th scope="row">Sobre un lateral</th><td>Bloques y puntales para controlar el balanceo. El dibujo muestra retenidas para mantener los puntales en posición.</td></tr>
+                <tr><th scope="row">Invertido</th><td>Huecos entre techo y terreno. La p. 37 muestra un apoyo adicional en la zona anterior.</td></tr>
+              </tbody>
+            </table></div>
+            <p>Descansa la carga en puntos estructurales adecuados y comprueba la ficha del modelo si hay baterías de tracción o depósitos en los bajos.</p>
+          </div>
+          <details class="recall"><summary>¿Cuántos puntos compara el esquema sobre ruedas?</summary><p>Tres como mínimo en el ejemplo y cuatro cuando la configuración lo permita.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/34.webp" target="_blank" rel="noopener">Vehículo sobre ruedas, p. 34 ↗</a>
+            <a href="excarcelacion-assets/paginas/35.webp" target="_blank" rel="noopener">Apoyos y posición lateral, p. 35 ↗</a>
+            <a href="excarcelacion-assets/paginas/36.webp" target="_blank" rel="noopener">Apuntalamiento lateral e invertido, p. 36 ↗</a>
+            <a href="excarcelacion-assets/paginas/37.webp" target="_blank" rel="noopener">Apoyo adicional, p. 37 ↗</a>
+          </div></details>
+        </section>
+
+        <section id="puertas" data-title="Puertas, lateral y tercera puerta">
+          <div class="sectiontop"><span class="source">Temario · pp. 37–40</span></div>
+          <h2>Qué hueco crea cada maniobra lateral</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>La retirada de <b>una puerta</b> abre un acceso localizado. La retirada de un <b>lateral</b> amplía ese acceso al eliminar las puertas y el pilar B. La <b>tercera puerta</b> crea una apertura posterior en el costado de un vehículo sin puerta trasera lateral.</div>
+          <div class="extra">
+            <p>En las láminas de puertas aparecen la zona de bisagras y la de cerradura. La deformación y la posición del vehículo condicionan qué lado permite un punto de trabajo controlado. Si se elimina el pilar B, se pierde un posible apoyo para una maniobra posterior de tablero, según la configuración.</p>
+            <p>La p. 40 usa «coche de 2 puertas» para contar las laterales. El término «tres puertas» en las láminas de extracción incluye el portón. En ambas maniobras se protegen las aristas que quedan en el trayecto de la víctima.</p>
+          </div>
+          <details class="recall"><summary>¿Qué elemento diferencia la retirada del lateral de quitar solo las puertas?</summary><p>La retirada del pilar B para dejar una abertura continua.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/38.webp" target="_blank" rel="noopener">Retirada de puerta, p. 38 ↗</a>
+            <a href="excarcelacion-assets/paginas/39.webp" target="_blank" rel="noopener">Retirada del lateral, p. 39 ↗</a>
+            <a href="excarcelacion-assets/paginas/40.webp" target="_blank" rel="noopener">Tercera puerta, p. 40 ↗</a>
+          </div></details>
+        </section>
+
+        <section id="techo" data-title="Retirada y dobleces del techo">
+          <div class="sectiontop"><span class="source">Temario · pp. 41–45</span></div>
+          <h2>Retirada total, parcial o doblez</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>El impreso recoge la <b>retirada total</b> y dobleces <b>hacia delante, hacia atrás, parcial, lateral e invertido</b>. El doblez invertido, llamado <b>ostra</b>, aparece en un vehículo sobre el techo.</div>
+          <div class="extra">
+            <p>Al elegir cómo abrir el techo importan el espacio de extracción, la posición del vehículo y la estructura que sigue soportando carga. Identifica los airbags de cortina, infladores y refuerzos ocultos. En todas las variantes, el equipo controla la pieza durante su movimiento y protege las aristas.</p>
+            <p>La lámina del doblez lateral muestra el uso de apoyos para recibir la pieza. En la ostra, los puntales ilustrados sostienen el vehículo invertido mientras se crea el hueco entre el techo y el piso del habitáculo.</p>
+          </div>
+          <details class="recall"><summary>¿Qué nombre recibe el doblez invertido en el temario?</summary><p>Ostra.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/41.webp" target="_blank" rel="noopener">Opciones sobre el techo, p. 41 ↗</a>
+            <a href="excarcelacion-assets/paginas/42.webp" target="_blank" rel="noopener">Doblez hacia delante, p. 42 ↗</a>
+            <a href="excarcelacion-assets/paginas/43.webp" target="_blank" rel="noopener">Doblez lateral, p. 43 ↗</a>
+            <a href="excarcelacion-assets/paginas/44.webp" target="_blank" rel="noopener">Doblez invertido, p. 44 ↗</a>
+            <a href="excarcelacion-assets/paginas/45.webp" target="_blank" rel="noopener">Apoyos en el doblez invertido, p. 45 ↗</a>
+          </div></details>
+        </section>
+
+        <section id="tablero" data-title="Tablero, pedales y hueco de los pies">
+          <div class="sectiontop"><span class="source">Temario · pp. 46–49</span></div>
+          <h2>El espacio que falta decide qué maniobra estudiar</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>El temario distingue <b>desplazar el tablero hacia delante</b>, <b>levantarlo</b> cuando ha descendido y <b>crear acceso al hueco de los pies</b> si el problema está localizado abajo.</div>
+          <div class="extra">
+            <p>El cilindro de separación transmite una carga importante a sus apoyos. En el ejemplo de la p. 46, la base necesita un apoyo reforzado cerca del pilar B. Los refuerzos pueden requerir trabajo coordinado en ambos lados del tablero. Si la carga cambia, se revisa la estabilización.</p>
+            <p>El impreso desaconseja usar la columna de dirección como punto de tracción en el ejemplo de turismo por el riesgo de fallo de sus uniones. La opción de acceso a los pies permite ver y valorar pedales y otras piezas que aprisionen a la víctima.</p>
+          </div>
+          <details class="recall"><summary>El tablero ha bajado sobre las piernas. ¿Qué maniobra ilustra la p. 48 para esa deformación?</summary><p>El levantamiento del tablero, para separarlo hacia arriba de la víctima.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/46.webp" target="_blank" rel="noopener">Desplazamiento del tablero, p. 46 ↗</a>
+            <a href="excarcelacion-assets/paginas/47.webp" target="_blank" rel="noopener">Acceso a los pies, p. 47 ↗</a>
+            <a href="excarcelacion-assets/paginas/48.webp" target="_blank" rel="noopener">Levantamiento y pedales, p. 48 ↗</a>
+            <a href="excarcelacion-assets/paginas/49.webp" target="_blank" rel="noopener">Ejemplo de levantamiento, p. 49 ↗</a>
+          </div></details>
+        </section>
+
+        <section id="pesados" data-title="Camiones y autobuses">
+          <div class="sectiontop"><span class="source">Temario · pp. 50–54</span></div>
+          <h2>Estabiliza la cabina y conserva una ruta de salida</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>En un <b>camión</b> importa el movimiento de la cabina respecto del chasis, la altura de trabajo y la carga. En un <b>autobús</b> identifica accesos y salidas, busca víctimas en todos los compartimentos y conserva una ruta para las camillas.</div>
+          <div class="extra">
+            <p>El temario diferencia la suspensión del conjunto y el bloqueo de la cabina. Si el anclaje de la cabina ha fallado, el equipo debe prever su movimiento. La plataforma facilita el trabajo en altura y exige coordinar cómo pasan herramientas y víctimas.</p>
+            <p>El acceso a un autobús puede aprovechar puertas, ventanas laterales y salidas de emergencia del techo. El impreso recuerda revisar también el maletero, las literas y los aseos cuando existan. Con varias víctimas, reparte roles y conserva despejado el recorrido de evacuación.</p>
+          </div>
+          <details class="recall"><summary>¿Por qué bloquear las ruedas puede resultar insuficiente en un camión?</summary><p>La cabina puede seguir moviéndose respecto del chasis si su bloqueo está dañado.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/50.webp" target="_blank" rel="noopener">Carga, estabilización y altura, p. 50 ↗</a>
+            <a href="excarcelacion-assets/paginas/51.webp" target="_blank" rel="noopener">Tipos y bloqueo de cabina, p. 51 ↗</a>
+            <a href="excarcelacion-assets/paginas/52.webp" target="_blank" rel="noopener">Acceso a la cabina, p. 52 ↗</a>
+            <a href="excarcelacion-assets/paginas/53.webp" target="_blank" rel="noopener">Tablero de camión y estructura del autobús, p. 53 ↗</a>
+            <a href="excarcelacion-assets/paginas/54.webp" target="_blank" rel="noopener">Búsqueda y evacuación en autobuses, p. 54 ↗</a>
+          </div></details>
+        </section>
+
         <section id="atrapamientos" data-title="Tipos de atrapamiento">
           <div class="sectiontop"><span class="source">Temario · p. 60</span></div>
           <h2>¿Qué impide que la persona salga?</h2>
@@ -97,62 +464,6 @@
           <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
             <a href="excarcelacion-assets/paginas/60.webp" target="_blank" rel="noopener">Temario, p. 60 ↗</a>
             <a href="https://www-pro.dgt.es/export/sites/web-DGT/.galerias/Borrar/MANUAL-DGT-APRAT.pdf#page=75" target="_blank" rel="noopener">Manual DGT–APRAT, p. 75 ↗</a>
-          </div></details>
-        </section>
-
-        <section id="vuelcos" data-title="Extracción en vuelcos">
-          <div class="sectiontop"><span class="source">Temario · pp. 60–61</span></div>
-          <h2>En un vuelco, comprueba qué sostiene a la víctima</h2>
-          <div class="essential"><div class="overline">Lo esencial</div>El impreso distingue a la <b>víctima libre en el habitáculo</b> de la <b>víctima suspendida por el cinturón</b>. En el segundo caso, el equipo prevé el soporte del cuerpo antes de liberar la sujeción.</div>
-          <div class="extra">
-            <p>Para la víctima libre, el temario destaca la luna trasera como posible hueco de acceso por su amplitud y la distancia respecto de la víctima. Si está suspendida, menciona el apoyo en tórax y cadera, con control cervical coordinado.</p>
-            <p>En el ejemplo de vuelco total, el impreso describe una extracción inicial en <b>prono</b> (boca abajo) y un cambio a <b>supino</b> (boca arriba) cuando hay espacio. El abordaje real depende de la valoración del equipo y de su protocolo.</p>
-            <p>El apunte de estabilización recuerda que el vehículo se asegura en la posición en que se encuentra para controlar desplazamientos horizontales, verticales y balanceo.</p>
-          </div>
-          <details class="recall"><summary>¿Qué cambia si el peso de la víctima descansa sobre el cinturón?</summary><p>El equipo debe prever cómo sostener el cuerpo antes de liberar el cinturón.</p></details>
-          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
-            <a href="excarcelacion-assets/paginas/60.webp" target="_blank" rel="noopener">Temario, p. 60 ↗</a>
-            <a href="excarcelacion-assets/paginas/61.webp" target="_blank" rel="noopener">Apunte de estabilización, p. 61 ↗</a>
-          </div></details>
-        </section>
-
-        <section id="angulos-delanteros" data-title="Ángulos · plazas delanteras">
-          <div class="sectiontop"><span class="source">Temario · pp. 58–59</span></div>
-          <h2>Delante, compara tres y cinco puertas</h2>
-          <div class="essential"><div class="overline">Lo esencial</div>Para conductor y acompañante delantero, ambas láminas dibujan <b>0° hacia atrás</b> y <b>90° a ambos lados</b>. La de <b>cinco puertas</b> añade dos diagonales, <b>25° y 60°</b>.</div>
-          <div class="extra">
-            <p>En cinco puertas las diagonales se reflejan según la plaza. Los 25° quedan hacia el lado de la plaza ocupada y los 60° hacia el contrario. En tres puertas, los esquemas de las plazas delanteras muestran la vía trasera y las laterales de 90°.</p>
-            <p>Estas cifras son las marcas de las láminas de estudio. La vía disponible depende del vehículo, su deformación y la situación de la víctima.</p>
-          </div>
-          <details class="recall"><summary>¿Qué dos ángulos desaparecen al pasar de cinco a tres puertas en las plazas delanteras?</summary><p>Las diagonales de 25° y 60°. Se conservan 0° y los dos 90°.</p></details>
-          <details class="extra references"><summary>Esquemas del bloque</summary><div class="reference-links">
-            <a href="excarcelacion-assets/paginas/58.webp" target="_blank" rel="noopener">Cinco puertas, p. 58 ↗</a>
-            <a href="excarcelacion-assets/paginas/59.webp" target="_blank" rel="noopener">Tres puertas, p. 59 ↗</a>
-          </div></details>
-        </section>
-
-        <section id="angulos-traseros" data-title="Ángulos · plazas traseras">
-          <div class="sectiontop"><span class="source">Temario · pp. 58–59</span></div>
-          <h2>Detrás, distingue plaza lateral y central</h2>
-          <div class="essential"><div class="overline">Lo esencial</div>Las dos láminas dan <b>0°, 20° y 60°</b> para una plaza trasera lateral. Para la central dan <b>0° y dos diagonales de 50°</b>. La de cinco puertas añade <b>90° a ambos lados</b> en los dos casos.</div>
-          <div class="extra">
-            <div class="data-table"><table>
-              <thead><tr><th scope="col">Plaza</th><th scope="col">Tres puertas</th><th scope="col">Cinco puertas</th></tr></thead>
-              <tbody>
-                <tr><th scope="row">Trasera lateral</th><td>0°, 20°, 60°</td><td>0°, 20°, 60°, 90° a ambos lados</td></tr>
-                <tr><th scope="row">Trasera central</th><td>0°, 50° a ambos lados</td><td>0°, 50° y 90° a ambos lados</td></tr>
-              </tbody>
-            </table></div>
-            <p>Lee las flechas de la lámina junto con las cifras. Las diagonales de las plazas traseras apuntan hacia la parte delantera dibujada.</p>
-          </div>
-          <div class="story extra">
-            <div class="overline">Casillero · 20°, 60° y 50°</div>
-            <p>Junto a la ventanilla trasera hay una <b>Noria (20)</b> a un lado y una <b>Sor (60)</b> al otro. Desde la plaza central se ve el mismo <b>Loro (50)</b> en los dos lados.</p>
-          </div>
-          <details class="recall"><summary>¿Qué cifra distingue a la plaza trasera central?</summary><p>50°, con una diagonal a cada lado.</p></details>
-          <details class="extra references"><summary>Esquemas del bloque</summary><div class="reference-links">
-            <a href="excarcelacion-assets/paginas/58.webp" target="_blank" rel="noopener">Cinco puertas, p. 58 ↗</a>
-            <a href="excarcelacion-assets/paginas/59.webp" target="_blank" rel="noopener">Tres puertas, p. 59 ↗</a>
           </div></details>
         </section>
 
@@ -203,21 +514,92 @@
           </div></details>
         </section>
 
-        <section id="seguridad" data-title="Seguridad del automóvil">
-          <div class="sectiontop"><span class="source">Temario · p. 61</span></div>
-          <h2>Antes, durante y después del impacto</h2>
-          <div class="essential"><div class="overline">Lo esencial</div><b>Primaria o activa</b> para evitar el siniestro. <b>Secundaria o pasiva</b> para limitar las lesiones durante el impacto. <b>Terciaria</b> para reducir las consecuencias después del impacto.</div>
+        <section id="material-extraccion" data-title="Material de extracción y traslado">
+          <div class="sectiontop"><span class="source">Temario · pp. 54–56</span></div>
+          <h2>Qué función cumple cada dispositivo</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>El impreso presenta el <b>collarín</b> para limitar movimiento cervical, el <b>Kendrick</b> como corsé semirrígido de extracción, el <b>tablero</b> como apoyo rígido para sacar a la víctima y el <b>colchón de vacío</b> para el traslado.</div>
           <div class="extra">
-            <ul>
-              <li><b>Primaria.</b> Frenos, ABS y control de estabilidad (ESP).</li>
-              <li><b>Secundaria.</b> Cinturón, pretensor, airbag y reposacabezas.</li>
-              <li><b>Terciaria.</b> Actuación coordinada de bomberos, policía y sanitarios. La disponibilidad de hojas de rescate también facilita la intervención posterior al impacto.</li>
-            </ul>
+            <p>Las férulas actúan sobre extremidades. Las de vacío se adaptan y endurecen al retirar el aire, las moldeables toman la forma deseada y las rígidas tienen forma fija. Las de vacío son sensibles a cortes y pinchazos. «Dama de Elche» es el nombre que usa el temario para el inmovilizador lateral de cabeza.</p>
+            <p>Las páginas describen técnicas de inmovilización del material de 2020. La elección actual depende de la valoración clínica y del protocolo. NICE reserva el tablero largo a la extracción en personas con sospecha de lesión espinal y pide un dispositivo indicado para el traslado.</p>
           </div>
-          <details class="recall"><summary>¿A qué nivel pertenecen el ABS, el pretensor y la intervención de bomberos?</summary><p>Primaria, secundaria y terciaria, respectivamente.</p></details>
+          <details class="recall"><summary>¿Qué dispositivo del esquema es un corsé semirrígido pensado para una persona sentada?</summary><p>El dispositivo de Kendrick, también llamado inmovilizador de espalda en el temario.</p></details>
           <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
-            <a href="excarcelacion-assets/paginas/61.webp" target="_blank" rel="noopener">Temario, p. 61 ↗</a>
-            <a href="https://www.euroncap.com/press-media/euro-ncap-improves-tertiary-safety-by-introducing-a-mobile-app-for-first-responders-in-europe/" target="_blank" rel="noopener">Euro NCAP · Seguridad terciaria ↗</a>
+            <a href="excarcelacion-assets/paginas/54.webp" target="_blank" rel="noopener">Coordinación de la extracción, p. 54 ↗</a>
+            <a href="excarcelacion-assets/paginas/55.webp" target="_blank" rel="noopener">Collarín, Kendrick y férulas, p. 55 ↗</a>
+            <a href="excarcelacion-assets/paginas/56.webp" target="_blank" rel="noopener">Tablero, inmovilizador de cabeza y colchón, p. 56 ↗</a>
+            <a href="https://www.nice.org.uk/guidance/NG41/chapter/recommendations#extrication" target="_blank" rel="noopener">NICE · Extracción en sospecha de lesión espinal ↗</a>
+          </div></details>
+        </section>
+
+        <section id="vias-extraccion" data-title="Cinco posiciones de extracción">
+          <div class="sectiontop"><span class="source">Temario · pp. 56–57</span></div>
+          <h2>Las cinco vías del ejemplo del conductor</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>El ejemplo numera <b>1</b> luna trasera, <b>2</b> lateral trasero del lado del conductor, <b>3</b> hueco trasero contrario, <b>4</b> puerta delantera contraria y <b>5</b> puerta de la propia plaza.</div>
+          <div class="extra">
+            <p>El recorrido puede aprovechar una abertura existente o requerir liberar espacio. El número identifica una vía del ejemplo impreso. En una intervención real, los equipos operativo y sanitario eligen un plan ajustado al atrapamiento, a la urgencia clínica y a los riesgos de la escena.</p>
+            <p>El impreso nombra la maniobra de Rautek al tratar la extracción de emergencia por la propia puerta. Mira las láminas siguientes para estudiar los ángulos por número de puertas y plaza ocupada.</p>
+          </div>
+          <details class="recall"><summary>¿Qué distingue la posición 4 de la 5 en el ejemplo?</summary><p>La 4 sale por la puerta delantera contraria, la del acompañante. La 5 sale por la puerta del lado del conductor.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/56.webp" target="_blank" rel="noopener">Posiciones 1 y 2, p. 56 ↗</a>
+            <a href="excarcelacion-assets/paginas/57.webp" target="_blank" rel="noopener">Posiciones 3 a 5, p. 57 ↗</a>
+            <a href="https://link.springer.com/article/10.1186/s13049-024-01312-z" target="_blank" rel="noopener">Consenso de la Faculty of Pre-Hospital Care (2025) ↗</a>
+          </div></details>
+        </section>
+
+        <section id="angulos-delanteros" data-title="Ángulos · plazas delanteras">
+          <div class="sectiontop"><span class="source">Temario · pp. 58–59</span></div>
+          <h2>Delante, compara tres y cinco puertas</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>Para conductor y acompañante delantero, ambas láminas dibujan <b>0° hacia atrás</b> y <b>90° a ambos lados</b>. La de <b>cinco puertas</b> añade dos diagonales, <b>25° y 60°</b>.</div>
+          <div class="extra">
+            <p>En cinco puertas las diagonales se reflejan según la plaza. Los 25° quedan hacia el lado de la plaza ocupada y los 60° hacia el contrario. En tres puertas, los esquemas de las plazas delanteras muestran la vía trasera y las laterales de 90°.</p>
+            <p>Estas cifras son las marcas de las láminas de estudio. La vía disponible depende del vehículo, su deformación y la situación de la víctima.</p>
+          </div>
+          <details class="recall"><summary>¿Qué dos ángulos desaparecen al pasar de cinco a tres puertas en las plazas delanteras?</summary><p>Las diagonales de 25° y 60°. Se conservan 0° y los dos 90°.</p></details>
+          <details class="extra references"><summary>Esquemas del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/58.webp" target="_blank" rel="noopener">Cinco puertas, p. 58 ↗</a>
+            <a href="excarcelacion-assets/paginas/59.webp" target="_blank" rel="noopener">Tres puertas, p. 59 ↗</a>
+          </div></details>
+        </section>
+
+        <section id="angulos-traseros" data-title="Ángulos · plazas traseras">
+          <div class="sectiontop"><span class="source">Temario · pp. 58–59</span></div>
+          <h2>Detrás, distingue plaza lateral y central</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>Las dos láminas dan <b>0°, 20° y 60°</b> para una plaza trasera lateral. Para la central dan <b>0° y dos diagonales de 50°</b>. La de cinco puertas añade <b>90° a ambos lados</b> en los dos casos.</div>
+          <div class="extra">
+            <div class="data-table"><table>
+              <thead><tr><th scope="col">Plaza</th><th scope="col">Tres puertas</th><th scope="col">Cinco puertas</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Trasera lateral</th><td>0°, 20°, 60°</td><td>0°, 20°, 60°, 90° a ambos lados</td></tr>
+                <tr><th scope="row">Trasera central</th><td>0°, 50° a ambos lados</td><td>0°, 50° y 90° a ambos lados</td></tr>
+              </tbody>
+            </table></div>
+            <p>Lee las flechas de la lámina junto con las cifras. Las diagonales de las plazas traseras apuntan hacia la parte delantera dibujada.</p>
+          </div>
+          <div class="story extra">
+            <div class="overline">Casillero · 20°, 60° y 50°</div>
+            <p>Junto a la ventanilla trasera hay una <b>Noria (20)</b> a un lado y una <b>Sor (60)</b> al otro. Desde la plaza central se ve el mismo <b>Loro (50)</b> en los dos lados.</p>
+          </div>
+          <details class="recall"><summary>¿Qué cifra distingue a la plaza trasera central?</summary><p>50°, con una diagonal a cada lado.</p></details>
+          <details class="extra references"><summary>Esquemas del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/58.webp" target="_blank" rel="noopener">Cinco puertas, p. 58 ↗</a>
+            <a href="excarcelacion-assets/paginas/59.webp" target="_blank" rel="noopener">Tres puertas, p. 59 ↗</a>
+          </div></details>
+        </section>
+
+        <section id="vuelcos" data-title="Extracción en vuelcos">
+          <div class="sectiontop"><span class="source">Temario · pp. 60–61</span></div>
+          <h2>En un vuelco, comprueba qué sostiene a la víctima</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>El impreso distingue a la <b>víctima libre en el habitáculo</b> de la <b>víctima suspendida por el cinturón</b>. En el segundo caso, el equipo prevé el soporte del cuerpo antes de liberar la sujeción.</div>
+          <div class="extra">
+            <p>Para la víctima libre, el temario destaca la luna trasera como posible hueco de acceso por su amplitud y la distancia respecto de la víctima. Si está suspendida, menciona el apoyo en tórax y cadera, con control cervical coordinado.</p>
+            <p>En el ejemplo de vuelco total, el impreso describe una extracción inicial en <b>prono</b> (boca abajo) y un cambio a <b>supino</b> (boca arriba) cuando hay espacio. El abordaje real depende de la valoración del equipo y de su protocolo.</p>
+            <p>El apunte de estabilización recuerda que el vehículo se asegura en la posición en que se encuentra para controlar desplazamientos horizontales, verticales y balanceo.</p>
+          </div>
+          <details class="recall"><summary>¿Qué cambia si el peso de la víctima descansa sobre el cinturón?</summary><p>El equipo debe prever cómo sostener el cuerpo antes de liberar el cinturón.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/60.webp" target="_blank" rel="noopener">Temario, p. 60 ↗</a>
+            <a href="excarcelacion-assets/paginas/61.webp" target="_blank" rel="noopener">Apunte de estabilización, p. 61 ↗</a>
           </div></details>
         </section>
 
@@ -247,56 +629,6 @@
           <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
             <a href="excarcelacion-assets/paginas/62.webp" target="_blank" rel="noopener">Tabla del temario, p. 62 ↗</a>
             <a href="excarcelacion-assets/paginas/63.webp" target="_blank" rel="noopener">Esquema del temario, p. 63 ↗</a>
-          </div></details>
-        </section>
-
-        <section id="hojas-rescate" data-title="Hojas de rescate">
-          <div class="sectiontop"><span class="source">Temario · p. 63</span></div>
-          <h2>Qué localiza la hoja de rescate</h2>
-          <div class="essential"><div class="overline">Lo esencial</div>La hoja de rescate del <b>modelo y variante del vehículo</b> ubica elementos de retención, refuerzos estructurales y fuentes de energía. En alta tensión distingue <b>batería, cable, componente y punto de desconexión</b>.</div>
-          <div class="extra">
-            <ul>
-              <li><b>Retención y protección.</b> Airbags, generadores de gas, pretensores, unidades de control y protección antivuelco activa.</li>
-              <li><b>Estructura.</b> Refuerzos y componentes que condicionan el acceso.</li>
-              <li><b>Energía y almacenamiento.</b> Batería, depósito de combustible, depósito de gas y válvula de seguridad, además de los elementos de alto voltaje.</li>
-            </ul>
-            <p>Euro NCAP utiliza el formato ISO 17840 en su protocolo poscolisión. Euro Rescue reúne fichas de modelos para los equipos de intervención.</p>
-          </div>
-          <details class="recall"><summary>¿Qué cuatro elementos de alto voltaje aparecen en la tabla de símbolos?</summary><p>Componente, cable, punto de desconexión y batería de alto voltaje.</p></details>
-          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
-            <a href="excarcelacion-assets/paginas/63.webp" target="_blank" rel="noopener">Simbología del temario, p. 63 ↗</a>
-            <a href="https://www.euroncap.com/media/85830/euro-ncap-protocol-post-crash-v10.pdf#page=6" target="_blank" rel="noopener">Protocolo poscolisión de Euro NCAP ↗</a>
-          </div></details>
-        </section>
-
-        <section id="herramientas-hidraulicas" data-title="Herramientas hidráulicas">
-          <div class="sectiontop"><span class="source">Apuntes · Herramientas, hoja 2/2</span></div>
-          <h2>Cortar, separar y empujar</h2>
-          <div class="essential"><div class="overline">Lo esencial</div>La <b>cizalla</b> corta, el <b>separador</b> abre huecos y, con el accesorio adecuado, puede traccionar, la <b>combinada</b> corta y separa, y el <b>cilindro telescópico</b> empuja para desplazar elementos.</div>
-          <div class="extra">
-            <p>Los apuntes citan EN 13204, bombas manuales y motorizadas, y comparan la doble línea convencional con CORE. En CORE el conducto interior lleva aceite a alta presión hacia la herramienta y el exterior devuelve aceite a baja presión a la bomba.</p>
-            <p class="caution">En CORE, Holmatro publica máximos de trabajo de <b>720 bar</b> en el conducto interior y <b>25 bar</b> en el exterior, con factor de seguridad 4:1. En la hoja manuscrita figura 725 bar en la ida. Para la ficha del equipo, toma la cifra del fabricante.</p>
-            <p>Las cunas y los puntales pertenecen a la estabilización. La capacidad de sostener carga y la de elevarla se especifican por separado en la ficha del equipo.</p>
-          </div>
-          <details class="recall"><summary>¿Por dónde va el retorno en una manguera CORE y qué presión máxima de trabajo indica Holmatro?</summary><p>Por el conducto exterior, con un máximo de trabajo de 25 bar.</p></details>
-          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
-            <a href="excarcelacion-assets/paginas/apuntes-herramientas.webp" target="_blank" rel="noopener">Apuntes sobre herramientas ↗</a>
-            <a href="https://www.holmatro.com/rescue/innovations/core-technology/" target="_blank" rel="noopener">Holmatro · Tecnología CORE ↗</a>
-          </div></details>
-        </section>
-
-        <section id="cojines" data-title="Cojines neumáticos">
-          <div class="sectiontop"><span class="source">Apuntes · Herramientas, hoja 2/2</span></div>
-          <h2>Presión, superficie de apoyo y altura</h2>
-          <div class="essential"><div class="overline">Lo esencial</div>La fuerza de elevación depende de la <b>presión</b> y de la <b>superficie efectiva de contacto</b>. En un cojín convencional, esa superficie disminuye al abombarse. Según los apuntes, apilar busca ganar altura y colocar en paralelo permite repartir la elevación.</div>
-          <div class="extra">
-            <p>En el croquis neumático, la botella suministra aire, el manorreductor regula la presión y la consola de mando controla el inflado. La presión de la botella y la de trabajo del cojín son datos distintos.</p>
-            <p>La hoja compara dos cojines convencionales en serie con los planos apilables. Como ejemplo de equipo específico, Holmatro indica <b>12 bar</b> y hasta <b>tres unidades</b> para su serie Stack Bags. La configuración, la presión y la carga admitidas se consultan en la ficha del modelo disponible.</p>
-          </div>
-          <details class="recall"><summary>Si disminuye la superficie de contacto a igual presión, ¿qué ocurre con la fuerza de elevación?</summary><p>Disminuye, porque la fuerza depende de la superficie efectiva sobre la que actúa la presión.</p></details>
-          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
-            <a href="excarcelacion-assets/paginas/apuntes-herramientas.webp" target="_blank" rel="noopener">Apuntes sobre cojines ↗</a>
-            <a href="https://www.holmatro.com/rescue/innovations/stack-bags-12-bar/" target="_blank" rel="noopener">Holmatro · Stack Bags de 12 bar ↗</a>
           </div></details>
         </section>
       </div>
@@ -337,7 +669,7 @@
       <div id="quiz" class="view" role="tabpanel" aria-labelledby="tab-quiz" hidden>
         <div class="panel">
           <h2 class="viewtitle">Autoevaluación con explicación</h2>
-          <p class="quizintro">Elige un bloque o responde las 36 preguntas.</p>
+          <p class="quizintro">Elige un bloque o responde las 90 preguntas.</p>
           <div class="controls quiz-controls">
             <label for="quiztopic">Bloque</label><select id="quiztopic"><option value="all">Todo el tema</option></select>
             <button id="resetquiz" type="button">Reiniciar selección</button>
@@ -349,17 +681,109 @@
       <div id="images" class="view" role="tabpanel" aria-labelledby="tab-images" hidden>
         <div class="panel">
           <h2 class="viewtitle">Páginas del temario y apuntes</h2>
-          <p>El material aportado incluye las páginas 58–64 de AcademiaBomberos.es y una hoja manuscrita sobre herramientas. Cada fotografía se abre ampliada en otra pestaña.</p>
-          <div class="gallery">
-            <a href="excarcelacion-assets/paginas/58.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/58.webp" alt="" width="2200" height="2200" loading="lazy"><span><b>P. 58</b> · Ángulos en cinco puertas</span></a>
-            <a href="excarcelacion-assets/paginas/59.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/59.webp" alt="" width="2200" height="2200" loading="lazy"><span><b>P. 59</b> · Ángulos en tres puertas</span></a>
-            <a href="excarcelacion-assets/paginas/60.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/60.webp" alt="" width="2200" height="2200" loading="lazy"><span><b>P. 60</b> · Vuelcos y atrapamientos</span></a>
-            <a href="excarcelacion-assets/paginas/61.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/61.webp" alt="" width="2200" height="2200" loading="lazy"><span><b>P. 61</b> · Planes impresos y seguridad</span></a>
-            <a href="excarcelacion-assets/paginas/62.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/62.webp" alt="" width="2200" height="2200" loading="lazy"><span><b>P. 62</b> · Fases e inercia</span></a>
-            <a href="excarcelacion-assets/paginas/63.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/63.webp" alt="" width="2200" height="2200" loading="lazy"><span><b>P. 63</b> · Cuello y simbología</span></a>
-            <a href="excarcelacion-assets/paginas/64.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/64.webp" alt="" width="2200" height="2200" loading="lazy"><span><b>P. 64</b> · Bibliografía y planes manuscritos</span></a>
-            <a href="excarcelacion-assets/paginas/apuntes-herramientas.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/apuntes-herramientas.webp" alt="" width="2200" height="2200" loading="lazy"><span><b>Apuntes</b> · Herramientas de rescate</span></a>
-          </div>
+          <p>Se incluyen las páginas 4–64 de AcademiaBomberos.es y una hoja manuscrita sobre herramientas. Abre un grupo para ver sus páginas y selecciona una fotografía para ampliarla.</p>
+          <details>
+            <summary>Equipos y herramientas · pp. 4–17</summary>
+            <div class="gallery">
+              <a href="excarcelacion-assets/paginas/4.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/4.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 4</b> · Seguridad personal</span></a>
+              <a href="excarcelacion-assets/paginas/5.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/5.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 5</b> · Manejo del equipo</span></a>
+              <a href="excarcelacion-assets/paginas/6.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/6.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 6</b> · Separadores</span></a>
+              <a href="excarcelacion-assets/paginas/7.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/7.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 7</b> · Apoyo del separador y cizallas</span></a>
+              <a href="excarcelacion-assets/paginas/8.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/8.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 8</b> · Corte con cizalla</span></a>
+              <a href="excarcelacion-assets/paginas/9.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/9.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 9</b> · Herramienta combinada y RAM</span></a>
+              <a href="excarcelacion-assets/paginas/10.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/10.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 10</b> · Cilindro de separación</span></a>
+              <a href="excarcelacion-assets/paginas/11.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/11.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 11</b> · Bombas manuales y ligeras</span></a>
+              <a href="excarcelacion-assets/paginas/12.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/12.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 12</b> · Bombas múltiples y mangueras</span></a>
+              <a href="excarcelacion-assets/paginas/13.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/13.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 13</b> · CORE y herramientas autónomas</span></a>
+              <a href="excarcelacion-assets/paginas/14.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/14.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 14</b> · Bloques, cuñas y cojines</span></a>
+              <a href="excarcelacion-assets/paginas/15.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/15.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 15</b> · Cojines y puntales</span></a>
+              <a href="excarcelacion-assets/paginas/16.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/16.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 16</b> · Apuntalamiento y cuidado del equipo</span></a>
+              <a href="excarcelacion-assets/paginas/17.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/17.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 17</b> · Revisión de herramientas y construcción del vehículo</span></a>
+            </div>
+          </details>
+          <details>
+            <summary>Carrocería, retención y alta tensión · pp. 18–27</summary>
+            <div class="gallery">
+              <a href="excarcelacion-assets/paginas/18.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/18.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 18</b> · Refuerzos, cristales y materiales</span></a>
+              <a href="excarcelacion-assets/paginas/19.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/19.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 19</b> · Híbridos y airbags frontales</span></a>
+              <a href="excarcelacion-assets/paginas/20.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/20.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 20</b> · Airbags laterales y pretensores</span></a>
+              <a href="excarcelacion-assets/paginas/21.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/21.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 21</b> · Baterías y componentes ocultos</span></a>
+              <a href="excarcelacion-assets/paginas/22.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/22.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 22</b> · ROPS y anatomía de la carrocería</span></a>
+              <a href="excarcelacion-assets/paginas/23.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/23.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 23</b> · Tipos de propulsión</span></a>
+              <a href="excarcelacion-assets/paginas/24.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/24.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 24</b> · Inversor y componentes</span></a>
+              <a href="excarcelacion-assets/paginas/25.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/25.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 25</b> · Batería de alta tensión</span></a>
+              <a href="excarcelacion-assets/paginas/26.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/26.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 26</b> · Cableado y batería auxiliar</span></a>
+              <a href="excarcelacion-assets/paginas/27.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/27.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 27</b> · Riesgos eléctricos e introducción al gas</span></a>
+            </div>
+          </details>
+          <details>
+            <summary>Vehículos a gas · pp. 28–31</summary>
+            <div class="gallery">
+              <a href="excarcelacion-assets/paginas/28.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/28.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 28</b> · Gas natural, bi-fuel y dual fuel</span></a>
+              <a href="excarcelacion-assets/paginas/29.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/29.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 29</b> · Circuito y depósitos de GLP y GNC</span></a>
+              <a href="excarcelacion-assets/paginas/30.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/30.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 30</b> · Depósito de GNL y regulación</span></a>
+              <a href="excarcelacion-assets/paginas/31.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/31.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 31</b> · Dispositivos de seguridad</span></a>
+            </div>
+          </details>
+          <details>
+            <summary>Escena y estabilización · pp. 32–37</summary>
+            <div class="gallery">
+              <a href="excarcelacion-assets/paginas/32.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/32.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 32</b> · Zonas y reconocimiento</span></a>
+              <a href="excarcelacion-assets/paginas/33.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/33.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 33</b> · Protección de ocupantes y cristales</span></a>
+              <a href="excarcelacion-assets/paginas/34.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/34.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 34</b> · Vehículo sobre ruedas</span></a>
+              <a href="excarcelacion-assets/paginas/35.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/35.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 35</b> · Apoyos y posición lateral</span></a>
+              <a href="excarcelacion-assets/paginas/36.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/36.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 36</b> · Puntales y vehículo invertido</span></a>
+              <a href="excarcelacion-assets/paginas/37.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/37.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 37</b> · Apoyo adicional y retirada de puerta</span></a>
+            </div>
+          </details>
+          <details>
+            <summary>Maniobras en turismos · pp. 38–49</summary>
+            <div class="gallery">
+              <a href="excarcelacion-assets/paginas/38.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/38.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 38</b> · Acceso por las bisagras</span></a>
+              <a href="excarcelacion-assets/paginas/39.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/39.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 39</b> · Retirada de puerta y lateral</span></a>
+              <a href="excarcelacion-assets/paginas/40.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/40.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 40</b> · Creación de una tercera puerta</span></a>
+              <a href="excarcelacion-assets/paginas/41.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/41.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 41</b> · Retirada total del techo</span></a>
+              <a href="excarcelacion-assets/paginas/42.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/42.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 42</b> · Doblez hacia delante</span></a>
+              <a href="excarcelacion-assets/paginas/43.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/43.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 43</b> · Doblez lateral</span></a>
+              <a href="excarcelacion-assets/paginas/44.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/44.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 44</b> · Doblez invertido</span></a>
+              <a href="excarcelacion-assets/paginas/45.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/45.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 45</b> · Apoyos en el doblez invertido</span></a>
+              <a href="excarcelacion-assets/paginas/46.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/46.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 46</b> · Desplazamiento del tablero</span></a>
+              <a href="excarcelacion-assets/paginas/47.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/47.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 47</b> · Acceso al área de los pies</span></a>
+              <a href="excarcelacion-assets/paginas/48.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/48.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 48</b> · Pedales y levantamiento del tablero</span></a>
+              <a href="excarcelacion-assets/paginas/49.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/49.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 49</b> · Ejemplo de levantamiento del tablero</span></a>
+            </div>
+          </details>
+          <details>
+            <summary>Vehículos pesados · pp. 50–54</summary>
+            <div class="gallery">
+              <a href="excarcelacion-assets/paginas/50.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/50.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 50</b> · Estabilización y altura</span></a>
+              <a href="excarcelacion-assets/paginas/51.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/51.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 51</b> · Tipos de cabina</span></a>
+              <a href="excarcelacion-assets/paginas/52.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/52.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 52</b> · Acceso a la cabina</span></a>
+              <a href="excarcelacion-assets/paginas/53.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/53.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 53</b> · Tablero de camión y estructura del autobús</span></a>
+              <a href="excarcelacion-assets/paginas/54.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/54.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 54</b> · Búsqueda, acceso y extracción en autobús</span></a>
+            </div>
+          </details>
+          <details>
+            <summary>Extracción y planes · pp. 55–61</summary>
+            <div class="gallery">
+              <a href="excarcelacion-assets/paginas/55.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/55.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 55</b> · Collarín, Kendrick y férulas</span></a>
+              <a href="excarcelacion-assets/paginas/56.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/56.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 56</b> · Material y posiciones 1–2</span></a>
+              <a href="excarcelacion-assets/paginas/57.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/57.webp" alt="" width="1800" height="1800" loading="lazy" decoding="async"><span><b>P. 57</b> · Posiciones 3–5</span></a>
+              <a href="excarcelacion-assets/paginas/58.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/58.webp" alt="" width="2200" height="2200" loading="lazy" decoding="async"><span><b>P. 58</b> · Ángulos en cinco puertas</span></a>
+              <a href="excarcelacion-assets/paginas/59.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/59.webp" alt="" width="2200" height="2200" loading="lazy" decoding="async"><span><b>P. 59</b> · Ángulos en tres puertas</span></a>
+              <a href="excarcelacion-assets/paginas/60.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/60.webp" alt="" width="2200" height="2200" loading="lazy" decoding="async"><span><b>P. 60</b> · Vuelcos y atrapamientos</span></a>
+              <a href="excarcelacion-assets/paginas/61.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/61.webp" alt="" width="2200" height="2200" loading="lazy" decoding="async"><span><b>P. 61</b> · Planes impresos y seguridad</span></a>
+            </div>
+          </details>
+          <details>
+            <summary>Fases, simbología y apuntes · pp. 62–64</summary>
+            <div class="gallery">
+              <a href="excarcelacion-assets/paginas/62.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/62.webp" alt="" width="2200" height="2200" loading="lazy" decoding="async"><span><b>P. 62</b> · Fases e inercia</span></a>
+              <a href="excarcelacion-assets/paginas/63.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/63.webp" alt="" width="2200" height="2200" loading="lazy" decoding="async"><span><b>P. 63</b> · Cuello y simbología</span></a>
+              <a href="excarcelacion-assets/paginas/64.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/64.webp" alt="" width="2200" height="2200" loading="lazy" decoding="async"><span><b>P. 64</b> · Bibliografía y planes manuscritos</span></a>
+              <a href="excarcelacion-assets/paginas/apuntes-herramientas.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/apuntes-herramientas.webp" alt="" width="2200" height="2200" loading="lazy" decoding="async"><span><b>Apuntes</b> · Herramientas de rescate</span></a>
+            </div>
+          </details>
         </div>
       </div>
       <div id="memory" class="view" role="tabpanel" aria-labelledby="tab-memory" hidden>
