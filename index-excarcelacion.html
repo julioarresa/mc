@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="es" data-study-key="excarcelacion">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#23483f">
+  <meta name="description" content="Tema 8 de bomberos. Atrapamientos, ángulos, planes de extracción y herramientas, con resumen, 36 tarjetas, 36 preguntas y las páginas del temario.">
+  <title>Excarcelación · Cuaderno de estudio</title>
+  <link rel="stylesheet" href="industriales-assets/cuaderno.css">
+  <link rel="stylesheet" href="cuaderno-assets/tema.css">
+  <style>
+    #images .gallery {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+    #images .gallery a {
+      display: block;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--paper);
+    }
+    #images .gallery img { display: block; width: 100%; height: auto; background: var(--mint); }
+    #images .gallery span { display: block; padding: 8px 10px; font-size: .85rem; }
+    @media (max-width: 1050px) {
+      #images .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 550px) {
+      #images .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media print {
+      main > .intro { display: block !important; }
+      .intro p { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip">Saltar al contenido</a>
+  <header class="top">
+    <div class="brand"><div><small>Cuaderno · Tema 08</small><b>Excarcelación</b></div></div>
+    <a class="home-link" href="index.html">← Todos los temas</a>
+    <button id="print" type="button">Imprimir resumen</button>
+  </header>
+  <div class="workspace">
+    <aside class="sidebar">
+      <h2>Tu recorrido</h2>
+      <div class="progress" role="progressbar" aria-label="Bloques repasados" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0"><span id="progressbar"></span></div>
+      <p id="progresslabel" aria-live="polite">Empieza por un bloque</p>
+      <nav id="index" class="index" aria-label="Índice del resumen"></nav>
+      <div class="help"><p>Marca cada bloque cuando puedas explicarlo sin mirar. El progreso se guarda en este navegador.</p></div>
+    </aside>
+    <main id="main">
+      <div class="intro">
+        <div>
+          <h1>Tema 8 · Excarcelación</h1>
+          <p>Identifica el atrapamiento, compara las vías de extracción y repasa los planes y las herramientas de rescate.</p>
+          <p>12 bloques de estudio, 36 tarjetas y 36 preguntas con explicación.</p>
+        </div>
+      </div>
+      <div class="toolbar">
+        <nav class="tabs" role="tablist" aria-label="Modos de estudio">
+          <button type="button" role="tab" id="tab-study" data-view="study" aria-controls="study" aria-selected="true">Estudiar</button>
+          <button type="button" role="tab" id="tab-quick" data-view="quick" aria-controls="quick" aria-selected="false" tabindex="-1">Repaso rápido</button>
+          <button type="button" role="tab" id="tab-flash" data-view="flash" aria-controls="flash" aria-selected="false" tabindex="-1">Tarjetas</button>
+          <button type="button" role="tab" id="tab-quiz" data-view="quiz" aria-controls="quiz" aria-selected="false" tabindex="-1">Test</button>
+          <button type="button" role="tab" id="tab-images" data-view="images" aria-controls="images" aria-selected="false" tabindex="-1">Fuentes</button>
+          <button type="button" role="tab" id="tab-memory" data-view="memory" aria-controls="memory" aria-selected="false" tabindex="-1">Tu casillero</button>
+        </nav>
+        <div class="studytools" id="studytools">
+          <label class="search"><span class="skip">Buscar en el resumen</span><input id="search" type="search" placeholder="Buscar por término o cifra…" aria-label="Buscar en el resumen"></label>
+          <label class="toggle"><input type="checkbox" id="essentials"> Solo lo esencial</label>
+          <span class="note" id="resultcount" aria-live="polite"></span>
+        </div>
+      </div>
+      <details class="mobileindex"><summary>Índice y progreso <span id="mobileprogress"></span></summary><nav id="mobilelinks" aria-label="Índice móvil"></nav></details>
+      <div id="study" class="view" role="tabpanel" aria-labelledby="tab-study">
+        <p class="empty" id="noresults" role="status" hidden>Sin coincidencias. Prueba con «vuelco», «90°» o «cojines».</p>
+
+        <section id="atrapamientos" data-title="Tipos de atrapamiento">
+          <div class="sectiontop"><span class="source">Temario · p. 60</span></div>
+          <h2>¿Qué impide que la persona salga?</h2>
+          <div class="essential"><div class="overline">Lo esencial</div><b>Mecánico</b> si la deformación bloquea las salidas. <b>Físico I</b> si la propia lesión impide salir. <b>Físico II</b> si la estructura u otro elemento aprisiona a la víctima, también en el exterior.</div>
+          <div class="extra">
+            <div class="data-table"><table>
+              <thead><tr><th scope="col">Tipo</th><th scope="col">Ejemplo para reconocerlo</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Mecánico</th><td>Ocupante con movilidad que sigue dentro porque las puertas deformadas no abren.</td></tr>
+                <tr><th scope="row">Físico I</th><td>El acceso está libre, pero las lesiones impiden que el ocupante salga por sus medios.</td></tr>
+                <tr><th scope="row">Físico II</th><td>Un pie queda apresado entre los pedales o una persona queda atrapada debajo del vehículo.</td></tr>
+              </tbody>
+            </table></div>
+            <p>Para el físico II, el impreso subraya la coordinación sanitaria ante la posible evolución tras la liberación.</p>
+            <p class="caution"><b>Colores según la fuente.</b> El manual DGT–APRAT usa azul para miembros atrapados y rojo para el atrapamiento exterior en su cuadro. La nota de la foto usa rojo para miembros y azul para vía aérea o circulación. Para la clasificación básica, memoriza la causa del atrapamiento.</p>
+          </div>
+          <details class="recall"><summary>La puerta abre, pero el pie está aprisionado por los pedales. ¿Qué tipo es?</summary><p>Físico II. Un elemento del vehículo retiene físicamente a la persona.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/60.webp" target="_blank" rel="noopener">Temario, p. 60 ↗</a>
+            <a href="https://www-pro.dgt.es/export/sites/web-DGT/.galerias/Borrar/MANUAL-DGT-APRAT.pdf#page=75" target="_blank" rel="noopener">Manual DGT–APRAT, p. 75 ↗</a>
+          </div></details>
+        </section>
+
+        <section id="vuelcos" data-title="Extracción en vuelcos">
+          <div class="sectiontop"><span class="source">Temario · pp. 60–61</span></div>
+          <h2>En un vuelco, comprueba qué sostiene a la víctima</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>El impreso distingue a la <b>víctima libre en el habitáculo</b> de la <b>víctima suspendida por el cinturón</b>. En el segundo caso, el equipo prevé el soporte del cuerpo antes de liberar la sujeción.</div>
+          <div class="extra">
+            <p>Para la víctima libre, el temario destaca la luna trasera como posible hueco de acceso por su amplitud y la distancia respecto de la víctima. Si está suspendida, menciona el apoyo en tórax y cadera, con control cervical coordinado.</p>
+            <p>En el ejemplo de vuelco total, el impreso describe una extracción inicial en <b>prono</b> (boca abajo) y un cambio a <b>supino</b> (boca arriba) cuando hay espacio. El abordaje real depende de la valoración del equipo y de su protocolo.</p>
+            <p>El apunte de estabilización recuerda que el vehículo se asegura en la posición en que se encuentra para controlar desplazamientos horizontales, verticales y balanceo.</p>
+          </div>
+          <details class="recall"><summary>¿Qué cambia si el peso de la víctima descansa sobre el cinturón?</summary><p>El equipo debe prever cómo sostener el cuerpo antes de liberar el cinturón.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/60.webp" target="_blank" rel="noopener">Temario, p. 60 ↗</a>
+            <a href="excarcelacion-assets/paginas/61.webp" target="_blank" rel="noopener">Apunte de estabilización, p. 61 ↗</a>
+          </div></details>
+        </section>
+
+        <section id="angulos-delanteros" data-title="Ángulos · plazas delanteras">
+          <div class="sectiontop"><span class="source">Temario · pp. 58–59</span></div>
+          <h2>Delante, compara tres y cinco puertas</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>Para conductor y acompañante delantero, ambas láminas dibujan <b>0° hacia atrás</b> y <b>90° a ambos lados</b>. La de <b>cinco puertas</b> añade dos diagonales, <b>25° y 60°</b>.</div>
+          <div class="extra">
+            <p>En cinco puertas las diagonales se reflejan según la plaza. Los 25° quedan hacia el lado de la plaza ocupada y los 60° hacia el contrario. En tres puertas, los esquemas de las plazas delanteras muestran la vía trasera y las laterales de 90°.</p>
+            <p>Estas cifras son las marcas de las láminas de estudio. La vía disponible depende del vehículo, su deformación y la situación de la víctima.</p>
+          </div>
+          <details class="recall"><summary>¿Qué dos ángulos desaparecen al pasar de cinco a tres puertas en las plazas delanteras?</summary><p>Las diagonales de 25° y 60°. Se conservan 0° y los dos 90°.</p></details>
+          <details class="extra references"><summary>Esquemas del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/58.webp" target="_blank" rel="noopener">Cinco puertas, p. 58 ↗</a>
+            <a href="excarcelacion-assets/paginas/59.webp" target="_blank" rel="noopener">Tres puertas, p. 59 ↗</a>
+          </div></details>
+        </section>
+
+        <section id="angulos-traseros" data-title="Ángulos · plazas traseras">
+          <div class="sectiontop"><span class="source">Temario · pp. 58–59</span></div>
+          <h2>Detrás, distingue plaza lateral y central</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>Las dos láminas dan <b>0°, 20° y 60°</b> para una plaza trasera lateral. Para la central dan <b>0° y dos diagonales de 50°</b>. La de cinco puertas añade <b>90° a ambos lados</b> en los dos casos.</div>
+          <div class="extra">
+            <div class="data-table"><table>
+              <thead><tr><th scope="col">Plaza</th><th scope="col">Tres puertas</th><th scope="col">Cinco puertas</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Trasera lateral</th><td>0°, 20°, 60°</td><td>0°, 20°, 60°, 90° a ambos lados</td></tr>
+                <tr><th scope="row">Trasera central</th><td>0°, 50° a ambos lados</td><td>0°, 50° y 90° a ambos lados</td></tr>
+              </tbody>
+            </table></div>
+            <p>Lee las flechas de la lámina junto con las cifras. Las diagonales de las plazas traseras apuntan hacia la parte delantera dibujada.</p>
+          </div>
+          <div class="story extra">
+            <div class="overline">Casillero · 20°, 60° y 50°</div>
+            <p>Junto a la ventanilla trasera hay una <b>Noria (20)</b> a un lado y una <b>Sor (60)</b> al otro. Desde la plaza central se ve el mismo <b>Loro (50)</b> en los dos lados.</p>
+          </div>
+          <details class="recall"><summary>¿Qué cifra distingue a la plaza trasera central?</summary><p>50°, con una diagonal a cada lado.</p></details>
+          <details class="extra references"><summary>Esquemas del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/58.webp" target="_blank" rel="noopener">Cinco puertas, p. 58 ↗</a>
+            <a href="excarcelacion-assets/paginas/59.webp" target="_blank" rel="noopener">Tres puertas, p. 59 ↗</a>
+          </div></details>
+        </section>
+
+        <section id="planes-impresos" data-title="Planes del temario impreso">
+          <div class="sectiontop"><span class="source">Temario · p. 61</span></div>
+          <h2>Plan A, plan B y plan de emergencia</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>El impreso asigna <b>20 min</b> al plan A o seguro, <b>10 min</b> al plan B o salida rápida y <b>3 min</b> al plan de emergencia. En sus tres definiciones, el tiempo va desde la llegada de los primeros intervinientes hasta la extracción.</div>
+          <div class="extra">
+            <div class="data-table"><table>
+              <thead><tr><th scope="col">Plan</th><th scope="col">Objetivo descrito</th><th scope="col">Tiempo del impreso</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">A · Seguro</th><td>Máximo espacio interior y exterior. Preferencia por la vía de 0° en el esquema.</td><td>20 min</td></tr>
+                <tr><th scope="row">B · Salida rápida</th><td>Máximo espacio interior con la abertura exterior mínima necesaria.</td><td>10 min</td></tr>
+                <tr><th scope="row">Emergencia</th><td>Prioridad a la vía de salida más rápida.</td><td>3 min</td></tr>
+              </tbody>
+            </table></div>
+          </div>
+          <div class="story extra">
+            <div class="overline">Casillero · 20, 10 y 3</div>
+            <p>La <b>Noria (20)</b> pide un hueco grande para el plan A. El <b>Toro (10)</b> sale rápido por una abertura más justa en el B. El <b>Humo (3)</b> recuerda el plan de emergencia.</p>
+          </div>
+          <details class="recall"><summary>¿En qué momento empieza el cómputo en los tres planes impresos?</summary><p>Con la llegada de los servicios de primera intervención.</p></details>
+          <details class="extra references"><summary>Fuente del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/61.webp" target="_blank" rel="noopener">Temario, p. 61 ↗</a>
+          </div></details>
+        </section>
+
+        <section id="planes-apuntes" data-title="Planes de los apuntes">
+          <div class="sectiontop"><span class="source">Apuntes manuscritos · p. 64</span></div>
+          <h2>Entorno y situación clínica</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>Los apuntes recogen cuatro opciones. <b>Autoextracción</b> sin tiempo asignado, <b>estable</b> en 15–20 min, <b>inestable</b> en 5–10 min y <b>emergencia</b> en 1–3 min.</div>
+          <div class="extra">
+            <div class="data-table"><table>
+              <thead><tr><th scope="col">Opción</th><th scope="col">Situación descrita en los apuntes</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Autoextracción</th><td>Valoración X–A–B–C–D normal. Persona consciente, orientada, con movilidad autónoma y sin dolor, según el apunte.</td></tr>
+                <tr><th scope="row">Estable</th><td>Entorno seguro y situación clínica estable.</td></tr>
+                <tr><th scope="row">Inestable</th><td>Entorno seguro y situación clínica inestable.</td></tr>
+                <tr><th scope="row">Emergencia</th><td>Entorno inseguro o emergencia clínica con riesgo inminente.</td></tr>
+              </tbody>
+            </table></div>
+            <p class="caution">Para el examen, identifica si se pregunta por el impreso o por los apuntes. En servicio, el plan se decide en equipo según la víctima, los riesgos y el protocolo local. El consenso prehospitalario británico de 2025 prioriza reducir el tiempo de atrapamiento y contempla la autoextracción cuando procede tras la valoración.</p>
+          </div>
+          <details class="recall"><summary>¿Qué condición comparten estable e inestable? ¿Qué los distingue?</summary><p>Ambos parten de un entorno seguro. Los distingue la situación clínica de la víctima.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/64.webp" target="_blank" rel="noopener">Apuntes, p. 64 ↗</a>
+            <a href="https://link.springer.com/article/10.1186/s13049-024-01312-z" target="_blank" rel="noopener">Consenso de la Faculty of Pre-Hospital Care (2025) ↗</a>
+          </div></details>
+        </section>
+
+        <section id="seguridad" data-title="Seguridad del automóvil">
+          <div class="sectiontop"><span class="source">Temario · p. 61</span></div>
+          <h2>Antes, durante y después del impacto</h2>
+          <div class="essential"><div class="overline">Lo esencial</div><b>Primaria o activa</b> para evitar el siniestro. <b>Secundaria o pasiva</b> para limitar las lesiones durante el impacto. <b>Terciaria</b> para reducir las consecuencias después del impacto.</div>
+          <div class="extra">
+            <ul>
+              <li><b>Primaria.</b> Frenos, ABS y control de estabilidad (ESP).</li>
+              <li><b>Secundaria.</b> Cinturón, pretensor, airbag y reposacabezas.</li>
+              <li><b>Terciaria.</b> Actuación coordinada de bomberos, policía y sanitarios. La disponibilidad de hojas de rescate también facilita la intervención posterior al impacto.</li>
+            </ul>
+          </div>
+          <details class="recall"><summary>¿A qué nivel pertenecen el ABS, el pretensor y la intervención de bomberos?</summary><p>Primaria, secundaria y terciaria, respectivamente.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/61.webp" target="_blank" rel="noopener">Temario, p. 61 ↗</a>
+            <a href="https://www.euroncap.com/press-media/euro-ncap-improves-tertiary-safety-by-introducing-a-mobile-app-for-first-responders-in-europe/" target="_blank" rel="noopener">Euro NCAP · Seguridad terciaria ↗</a>
+          </div></details>
+        </section>
+
+        <section id="fases" data-title="Fases y hora de oro">
+          <div class="sectiontop"><span class="source">Temario · p. 62</span></div>
+          <h2>Las tres fases del esquema de mortalidad</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>El impreso asocia la <b>fase I</b> a fallecimientos inmediatos (10 %), la <b>fase II</b> al periodo precoz o «hora de oro» (75 %) y la <b>fase III</b> a complicaciones tardías, a los días o semanas (15 %).</div>
+          <div class="extra">
+            <p>La «hora de oro» resume la importancia de la valoración y la asistencia precoces en traumatismos graves. El 10/75/15 es el reparto didáctico de esta página. La distribución observada en estudios de trauma varía según la población y el sistema asistencial.</p>
+          </div>
+          <details class="recall"><summary>¿Qué fase corresponde a la asistencia precoz y cuál a los fallecimientos por complicaciones tardías?</summary><p>Fase II para la asistencia precoz y fase III para las complicaciones tardías.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/62.webp" target="_blank" rel="noopener">Temario, p. 62 ↗</a>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/16125066/" target="_blank" rel="noopener">Estudio sobre la distribución temporal de la mortalidad por trauma ↗</a>
+          </div></details>
+        </section>
+
+        <section id="cinematica" data-title="Inercia e hiperflexión">
+          <div class="sectiontop"><span class="source">Temario · pp. 62–63</span></div>
+          <h2>Qué le ocurre al cuerpo en una desaceleración</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>Una detención brusca somete a los tejidos a cargas por <b>desaceleración</b>. <b>Hiperflexión</b> es la flexión excesiva del cuello y <b>hiperextensión</b>, su extensión excesiva.</div>
+          <div class="extra">
+            <p>La tabla de la p. 62 compara reposo y choque a 100 km/h con ejemplos de hígado, encéfalo, riñón o corazón y bazo. Su «peso en choque» ilustra el aumento de carga aparente. La masa del órgano permanece constante y la fuerza depende de cómo se produce la desaceleración.</p>
+            <p>La lámina siguiente dibuja la cabeza hacia delante en hiperflexión y hacia atrás en hiperextensión.</p>
+          </div>
+          <details class="recall"><summary>¿Qué describe «hiperextensión» en el dibujo?</summary><p>Un movimiento excesivo de la cabeza hacia atrás respecto del tronco.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/62.webp" target="_blank" rel="noopener">Tabla del temario, p. 62 ↗</a>
+            <a href="excarcelacion-assets/paginas/63.webp" target="_blank" rel="noopener">Esquema del temario, p. 63 ↗</a>
+          </div></details>
+        </section>
+
+        <section id="hojas-rescate" data-title="Hojas de rescate">
+          <div class="sectiontop"><span class="source">Temario · p. 63</span></div>
+          <h2>Qué localiza la hoja de rescate</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>La hoja de rescate del <b>modelo y variante del vehículo</b> ubica elementos de retención, refuerzos estructurales y fuentes de energía. En alta tensión distingue <b>batería, cable, componente y punto de desconexión</b>.</div>
+          <div class="extra">
+            <ul>
+              <li><b>Retención y protección.</b> Airbags, generadores de gas, pretensores, unidades de control y protección antivuelco activa.</li>
+              <li><b>Estructura.</b> Refuerzos y componentes que condicionan el acceso.</li>
+              <li><b>Energía y almacenamiento.</b> Batería, depósito de combustible, depósito de gas y válvula de seguridad, además de los elementos de alto voltaje.</li>
+            </ul>
+            <p>Euro NCAP utiliza el formato ISO 17840 en su protocolo poscolisión. Euro Rescue reúne fichas de modelos para los equipos de intervención.</p>
+          </div>
+          <details class="recall"><summary>¿Qué cuatro elementos de alto voltaje aparecen en la tabla de símbolos?</summary><p>Componente, cable, punto de desconexión y batería de alto voltaje.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/63.webp" target="_blank" rel="noopener">Simbología del temario, p. 63 ↗</a>
+            <a href="https://www.euroncap.com/media/85830/euro-ncap-protocol-post-crash-v10.pdf#page=6" target="_blank" rel="noopener">Protocolo poscolisión de Euro NCAP ↗</a>
+          </div></details>
+        </section>
+
+        <section id="herramientas-hidraulicas" data-title="Herramientas hidráulicas">
+          <div class="sectiontop"><span class="source">Apuntes · Herramientas, hoja 2/2</span></div>
+          <h2>Cortar, separar y empujar</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>La <b>cizalla</b> corta, el <b>separador</b> abre huecos y, con el accesorio adecuado, puede traccionar, la <b>combinada</b> corta y separa, y el <b>cilindro telescópico</b> empuja para desplazar elementos.</div>
+          <div class="extra">
+            <p>Los apuntes citan EN 13204, bombas manuales y motorizadas, y comparan la doble línea convencional con CORE. En CORE el conducto interior lleva aceite a alta presión hacia la herramienta y el exterior devuelve aceite a baja presión a la bomba.</p>
+            <p class="caution">En CORE, Holmatro publica máximos de trabajo de <b>720 bar</b> en el conducto interior y <b>25 bar</b> en el exterior, con factor de seguridad 4:1. En la hoja manuscrita figura 725 bar en la ida. Para la ficha del equipo, toma la cifra del fabricante.</p>
+            <p>Las cunas y los puntales pertenecen a la estabilización. La capacidad de sostener carga y la de elevarla se especifican por separado en la ficha del equipo.</p>
+          </div>
+          <details class="recall"><summary>¿Por dónde va el retorno en una manguera CORE y qué presión máxima de trabajo indica Holmatro?</summary><p>Por el conducto exterior, con un máximo de trabajo de 25 bar.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/apuntes-herramientas.webp" target="_blank" rel="noopener">Apuntes sobre herramientas ↗</a>
+            <a href="https://www.holmatro.com/rescue/innovations/core-technology/" target="_blank" rel="noopener">Holmatro · Tecnología CORE ↗</a>
+          </div></details>
+        </section>
+
+        <section id="cojines" data-title="Cojines neumáticos">
+          <div class="sectiontop"><span class="source">Apuntes · Herramientas, hoja 2/2</span></div>
+          <h2>Presión, superficie de apoyo y altura</h2>
+          <div class="essential"><div class="overline">Lo esencial</div>La fuerza de elevación depende de la <b>presión</b> y de la <b>superficie efectiva de contacto</b>. En un cojín convencional, esa superficie disminuye al abombarse. Según los apuntes, apilar busca ganar altura y colocar en paralelo permite repartir la elevación.</div>
+          <div class="extra">
+            <p>En el croquis neumático, la botella suministra aire, el manorreductor regula la presión y la consola de mando controla el inflado. La presión de la botella y la de trabajo del cojín son datos distintos.</p>
+            <p>La hoja compara dos cojines convencionales en serie con los planos apilables. Como ejemplo de equipo específico, Holmatro indica <b>12 bar</b> y hasta <b>tres unidades</b> para su serie Stack Bags. La configuración, la presión y la carga admitidas se consultan en la ficha del modelo disponible.</p>
+          </div>
+          <details class="recall"><summary>Si disminuye la superficie de contacto a igual presión, ¿qué ocurre con la fuerza de elevación?</summary><p>Disminuye, porque la fuerza depende de la superficie efectiva sobre la que actúa la presión.</p></details>
+          <details class="extra references"><summary>Fuentes del bloque</summary><div class="reference-links">
+            <a href="excarcelacion-assets/paginas/apuntes-herramientas.webp" target="_blank" rel="noopener">Apuntes sobre cojines ↗</a>
+            <a href="https://www.holmatro.com/rescue/innovations/stack-bags-12-bar/" target="_blank" rel="noopener">Holmatro · Stack Bags de 12 bar ↗</a>
+          </div></details>
+        </section>
+      </div>
+
+      <div id="quick" class="view" role="tabpanel" aria-labelledby="tab-quick" hidden>
+        <div class="panel">
+          <h2 class="viewtitle">Repaso rápido</h2>
+          <div id="quickgrid" class="quickgrid"></div>
+        </div>
+      </div>
+      <div id="flash" class="view" role="tabpanel" aria-labelledby="tab-flash" hidden>
+        <div class="panel">
+          <h2 class="viewtitle">Responde antes de descubrir</h2>
+          <p class="note">«Lo recuerdo» programa el siguiente repaso en 1, 3, 7 o 14 días. «Repetir hoy» deja la tarjeta pendiente.</p>
+          <div class="controls">
+            <label for="deck">Mazo</label>
+            <select id="deck"><option value="all">Todas las tarjetas</option><option value="due">Pendientes hoy</option><option value="repeat">Para repetir</option></select>
+            <label for="cardtopic">Bloque</label>
+            <select id="cardtopic"><option value="all">Todos</option></select>
+            <button id="shuffle" type="button">Mezclar</button>
+          </div>
+          <div class="note" id="flashcount" aria-live="polite"></div>
+          <div class="flashbox">
+            <div class="overline" id="flashtag"></div>
+            <h3 id="flashq"></h3>
+            <button id="reveal" type="button">Ver respuesta</button>
+            <div class="answer" id="flasha" tabindex="-1" aria-live="polite" hidden></div>
+          </div>
+          <div class="controls">
+            <button id="prev" type="button">← Anterior</button>
+            <button id="again" type="button" disabled>Repetir hoy</button>
+            <button id="remember" type="button" class="primary" disabled>Lo recuerdo</button>
+            <button id="next" type="button">Siguiente →</button>
+          </div>
+          <p class="note" id="flashstatus" aria-live="polite"></p>
+        </div>
+      </div>
+      <div id="quiz" class="view" role="tabpanel" aria-labelledby="tab-quiz" hidden>
+        <div class="panel">
+          <h2 class="viewtitle">Autoevaluación con explicación</h2>
+          <p class="quizintro">Elige un bloque o responde las 36 preguntas.</p>
+          <div class="controls quiz-controls">
+            <label for="quiztopic">Bloque</label><select id="quiztopic"><option value="all">Todo el tema</option></select>
+            <button id="resetquiz" type="button">Reiniciar selección</button>
+            <span id="score" class="score" aria-live="polite"></span>
+          </div>
+          <div id="quizlist"></div>
+        </div>
+      </div>
+      <div id="images" class="view" role="tabpanel" aria-labelledby="tab-images" hidden>
+        <div class="panel">
+          <h2 class="viewtitle">Páginas del temario y apuntes</h2>
+          <p>El material aportado incluye las páginas 58–64 de AcademiaBomberos.es y una hoja manuscrita sobre herramientas. Cada fotografía se abre ampliada en otra pestaña.</p>
+          <div class="gallery">
+            <a href="excarcelacion-assets/paginas/58.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/58.webp" alt="" width="2200" height="2200" loading="lazy"><span><b>P. 58</b> · Ángulos en cinco puertas</span></a>
+            <a href="excarcelacion-assets/paginas/59.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/59.webp" alt="" width="2200" height="2200" loading="lazy"><span><b>P. 59</b> · Ángulos en tres puertas</span></a>
+            <a href="excarcelacion-assets/paginas/60.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/60.webp" alt="" width="2200" height="2200" loading="lazy"><span><b>P. 60</b> · Vuelcos y atrapamientos</span></a>
+            <a href="excarcelacion-assets/paginas/61.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/61.webp" alt="" width="2200" height="2200" loading="lazy"><span><b>P. 61</b> · Planes impresos y seguridad</span></a>
+            <a href="excarcelacion-assets/paginas/62.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/62.webp" alt="" width="2200" height="2200" loading="lazy"><span><b>P. 62</b> · Fases e inercia</span></a>
+            <a href="excarcelacion-assets/paginas/63.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/63.webp" alt="" width="2200" height="2200" loading="lazy"><span><b>P. 63</b> · Cuello y simbología</span></a>
+            <a href="excarcelacion-assets/paginas/64.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/64.webp" alt="" width="2200" height="2200" loading="lazy"><span><b>P. 64</b> · Bibliografía y planes manuscritos</span></a>
+            <a href="excarcelacion-assets/paginas/apuntes-herramientas.webp" target="_blank" rel="noopener"><img src="excarcelacion-assets/paginas/apuntes-herramientas.webp" alt="" width="2200" height="2200" loading="lazy"><span><b>Apuntes</b> · Herramientas de rescate</span></a>
+          </div>
+        </div>
+      </div>
+      <div id="memory" class="view" role="tabpanel" aria-labelledby="tab-memory" hidden>
+        <div class="panel">
+          <h2 class="viewtitle">Escenas del casillero</h2>
+          <div id="stories"></div>
+          <details>
+            <summary>Consultar mi casillero completo · 0–100</summary>
+            <div class="controls"><label for="pegsearch">Buscar casilla o imagen</label><input id="pegsearch" type="search" class="pegsearch" placeholder="20, Noria…"></div>
+            <div id="peglist" class="peglist"></div>
+          </details>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="excarcelacion-assets/practica.js" defer></script>
+  <script src="industriales-assets/cuaderno.js" defer></script>
+  <script src="cuaderno-assets/casillero.js" defer></script>
+</body>
+</html>
