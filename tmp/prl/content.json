@@ -10,7 +10,7 @@
         "rd:segunda-3"
       ],
       "essential": "<b>Ley 31/1995, de 8 de noviembre:</b> marco de derechos, obligaciones y participación. <b>RD 39/1997, de 17 de enero:</b> Reglamento de los Servicios de Prevención (RSP), que concreta integración, evaluación, organización y formación.",
-      "body": "<div class=\"tablewrap\"><table><thead><tr><th scope=\"col\">Norma</th><th scope=\"col\">Publicación</th><th scope=\"col\">Entrada en vigor</th><th scope=\"col\">Mapa</th></tr></thead><tbody><tr><td>LPRL</td><td>BOE de 10/11/1995</td><td>10/02/1996</td><td>7 capítulos; numeración hasta el art. 54, con preceptos derogados y un art. 32 bis.</td></tr><tr><td>RSP</td><td>BOE de 31/01/1997</td><td>31/03/1997</td><td>7 capítulos, arts. 1–39 con artículos bis y 8 anexos. El art. 35 tuvo entrada diferida al 31/01/1998.</td></tr></tbody></table></div><p>La prevención persigue promover la seguridad y salud mediante medidas y actividades para prevenir los riesgos del trabajo. Sus disposiciones laborales son <b>mínimas, indisponibles y mejorables por convenio colectivo</b>.</p><div class=\"tablewrap\"><table><thead><tr><th scope=\"col\">Capítulo LPRL</th><th scope=\"col\">Contenido</th></tr></thead><tbody><tr><td>I · 1–4</td><td>Objeto, ámbito y definiciones.</td></tr><tr><td>II · 5–13</td><td>Política preventiva y Administraciones.</td></tr><tr><td>III · 14–29</td><td>Derechos y obligaciones.</td></tr><tr><td>IV · 30–32 bis</td><td>Servicios y recursos preventivos.</td></tr><tr><td>V · 33–40</td><td>Consulta y participación.</td></tr><tr><td>VI · 41</td><td>Fabricantes, importadores y suministradores.</td></tr><tr><td>VII · 42–54</td><td>Responsabilidades y sanciones; varios artículos derogados.</td></tr></tbody></table></div><p class=\"note\">Revisión: 10/11/2026. Textos consolidados consultados: LPRL, última actualización publicada el 09/04/2026; RSP, el 17/10/2025. Los test son preguntas propias de práctica. La prioridad de repaso se centra en definiciones, sujetos, excepciones, cifras y plazos.</p>",
+      "body": "<div class=\"tablewrap\"><table><thead><tr><th scope=\"col\">Norma</th><th scope=\"col\">Publicación</th><th scope=\"col\">Entrada en vigor</th><th scope=\"col\">Mapa</th></tr></thead><tbody><tr><td>LPRL</td><td>BOE de 10/11/1995</td><td>10/02/1996</td><td>7 capítulos, arts. 1–45 y 53–54, incluido el art. 32 bis, con algunos artículos parcialmente derogados.</td></tr><tr><td>RSP</td><td>BOE de 31/01/1997</td><td>31/03/1997</td><td>7 capítulos, arts. 1–39 con artículos bis y 8 anexos. El art. 35 tuvo entrada diferida al 31/01/1998.</td></tr></tbody></table></div><p>La prevención persigue promover la seguridad y salud mediante medidas y actividades para prevenir los riesgos del trabajo. Sus disposiciones laborales son <b>mínimas, indisponibles y mejorables por convenio colectivo</b>.</p><div class=\"tablewrap\"><table><thead><tr><th scope=\"col\">Capítulo LPRL</th><th scope=\"col\">Contenido</th></tr></thead><tbody><tr><td>I · 1–4</td><td>Objeto, ámbito y definiciones.</td></tr><tr><td>II · 5–13</td><td>Política preventiva y Administraciones.</td></tr><tr><td>III · 14–29</td><td>Derechos y obligaciones.</td></tr><tr><td>IV · 30–32 bis</td><td>Servicios y recursos preventivos.</td></tr><tr><td>V · 33–40</td><td>Consulta y participación.</td></tr><tr><td>VI · 41</td><td>Fabricantes, importadores y suministradores.</td></tr><tr><td>VII · 42–45 y 53–54</td><td>Responsabilidades, requerimientos, paralización, medidas correctoras, cierre y contratación.</td></tr></tbody></table></div><p class=\"note\"><b>Fuera del temario por falta de vigencia.</b> En la LPRL, los arts. 46–52 completos, el art. 3.4, los apartados 2, 4 y 5 del art. 42 y, del art. 45, los dos primeros párrafos del apartado 1 y todo el apartado 2. En el RSP, la disposición transitoria tercera (derogada) y la disposición adicional decimotercera (anulada). Se estudia el contenido vigente de los arts. 42 y 45. <a href=\"https://www.boe.es/buscar/act.php?id=BOE-A-2000-15060#ddunica\" target=\"_blank\" rel=\"noopener noreferrer\">LISOS · Disposición derogatoria ↗</a></p><p class=\"note\">Revisión: 22/12/2026. Textos consolidados consultados: LPRL, última actualización publicada el 09/04/2026; RSP, el 17/10/2025. Los test son preguntas propias de práctica. La prioridad de repaso se centra en definiciones, sujetos, excepciones, cifras y plazos.</p>",
       "trap": "No intercambies fecha de la norma, publicación y entrada en vigor. La fecha del RD no es la de la Ley.",
       "questions": [
         [
@@ -1131,7 +1131,7 @@
     },
     {
       "id": "responsabilidades",
-      "title": "Requerimientos, responsabilidades y derogaciones",
+      "title": "Responsabilidades, requerimientos y medidas correctoras",
       "refs": [
         "ley:a42",
         "ley:a43",
@@ -1141,7 +1141,7 @@
         "ley:a54"
       ],
       "essential": "El incumplimiento empresarial puede originar responsabilidad <b>administrativa y, en su caso, penal y civil</b>. La administrativa es compatible con indemnizaciones y recargo de prestaciones conforme al art. 42.3.",
-      "body": "<p>La ITSS requiere por escrito subsanar deficiencias, indicando plazo e informando a delegados; ello no impide proponer sanción. Ante riesgo grave e inminente puede paralizar inmediatamente. En infracciones de excepcional gravedad, Gobierno u órgano autonómico competente pueden suspender actividades o, en caso extremo, cerrar el centro, sin perjuicio de salarios e indemnizaciones.</p><div class=\"caution\"><b>Texto vigente:</b> los arts. <b>45–52 están derogados</b>, además del art. 42.2. No memorices como vigentes sus antiguas cuantías, clasificación o prescripción. El régimen sancionador se consulta en el texto refundido de la LISOS (RDL 5/2000). El art. 54 conserva una remisión histórica a contratación pública; estudia su consecuencia con la legislación de contratación vigente cuando lo exija la convocatoria.</div>",
+      "body": "<p><b>Arts. 43 y 44.</b> La ITSS requiere por escrito subsanar las deficiencias, indica el plazo e informa a los delegados. El requerimiento es compatible con la propuesta de sanción. Ante riesgo grave e inminente puede paralizar inmediatamente los trabajos.</p><p><b>Art. 45.1 (parte vigente).</b> En las relaciones del personal civil al servicio de las Administraciones públicas, las responsabilidades por infracciones preventivas se exigen mediante una resolución de la autoridad competente que impone las medidas correctoras correspondientes.</p><p>En la Administración General del Estado, el procedimiento sigue estos principios:</p><ul><li>La ITSS lo inicia por orden superior, por iniciativa propia o a petición de los representantes del personal.</li><li>La Inspección requiere medidas y plazo de ejecución, y comunica el requerimiento a la unidad inspeccionada para que formule alegaciones.</li><li>Si discrepan los ministros competentes, resuelve el Consejo de Ministros.</li></ul><p><b>Art. 53.</b> En infracciones de excepcional gravedad, el Gobierno o el órgano autonómico competente puede suspender las actividades o, en caso extremo, cerrar el centro, preservando el pago del salario o de las indemnizaciones que procedan.</p><p><b>Art. 54.</b> Prevé limitaciones a la contratación con la Administración por delitos o infracciones administrativas muy graves en materia de seguridad y salud laboral. Su remisión histórica debe interpretarse conforme a la vigente Ley 9/2017 de Contratos del Sector Público.</p>",
       "trap": "Requerir que se corrija no impide sancionar. La paralización protectora no equivale por sí misma a una sanción.",
       "questions": [
         [
@@ -1168,14 +1168,14 @@
         ],
         [
           "ley:a45",
-          "Los artículos 45–52 de la LPRL están…",
-          "Derogados",
+          "Según la parte vigente del art. 45.1, ¿cómo se exigen las responsabilidades por infracciones preventivas en las relaciones del personal civil de las Administraciones públicas?",
+          "Mediante medidas correctoras impuestas por resolución de la autoridad competente",
           [
-            "Todos vigentes con las cuantías de 1995",
-            "Suspendidos solo durante emergencias",
-            "Sustituidos por decisiones del comité"
+            "Exclusivamente mediante multas económicas",
+            "Mediante una resolución del Comité de Seguridad y Salud",
+            "Mediante un acuerdo voluntario entre los trabajadores"
           ],
-          "La consolidación los identifica como derogados; evita estudiar sus versiones históricas como vigentes."
+          "Los párrafos vigentes del art. 45.1 regulan las medidas correctoras para el personal civil de las Administraciones públicas y los principios del procedimiento en la AGE."
         ]
       ]
     },
@@ -1927,12 +1927,12 @@
       "a": "<b>No impide la propuesta de sanción correspondiente</b>. El art. 43 exige requerimiento escrito con deficiencias y plazo, sin perjuicio de sanción."
     },
     {
-      "id": "prl-responsabilidades-3",
+      "id": "prl-responsabilidades-45-1",
       "block": "responsabilidades",
       "page": "ley:a45",
       "ref": "LPRL · art. 45",
-      "q": "Los artículos 45–52 de la LPRL están…",
-      "a": "<b>Derogados</b>. La consolidación los identifica como derogados; evita estudiar sus versiones históricas como vigentes."
+      "q": "Según la parte vigente del art. 45.1, ¿cómo se exigen las responsabilidades por infracciones preventivas en las relaciones del personal civil de las Administraciones públicas?",
+      "a": "<b>Mediante medidas correctoras impuestas por resolución de la autoridad competente</b>. Los párrafos vigentes del art. 45.1 regulan las medidas correctoras para el personal civil de las Administraciones públicas y los principios del procedimiento en la AGE."
     },
     {
       "id": "prl-auditoria-1",
@@ -3123,15 +3123,15 @@
       "block": "responsabilidades",
       "page": "ley:a45",
       "ref": "LPRL · art. 45",
-      "q": "Los artículos 45–52 de la LPRL están…",
+      "q": "Según la parte vigente del art. 45.1, ¿cómo se exigen las responsabilidades por infracciones preventivas en las relaciones del personal civil de las Administraciones públicas?",
       "options": [
-        "Sustituidos por decisiones del comité",
-        "Derogados",
-        "Todos vigentes con las cuantías de 1995",
-        "Suspendidos solo durante emergencias"
+        "Mediante un acuerdo voluntario entre los trabajadores",
+        "Mediante medidas correctoras impuestas por resolución de la autoridad competente",
+        "Exclusivamente mediante multas económicas",
+        "Mediante una resolución del Comité de Seguridad y Salud"
       ],
       "correct": 1,
-      "explanation": "La consolidación los identifica como derogados; evita estudiar sus versiones históricas como vigentes."
+      "explanation": "Los párrafos vigentes del art. 45.1 regulan las medidas correctoras para el personal civil de las Administraciones públicas y los principios del procedimiento en la AGE."
     },
     {
       "id": "prl-q76",
