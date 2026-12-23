@@ -55,6 +55,14 @@ for heading in soup.select('div.bloque h5.articulo'):
     assert paragraphs, n
     units.append({'id': 'a'+str(n), 'group':group_for(n), 'label':f'Artículo {n}', 'title':match[2].rstrip('.'), 'summary':summary[n], 'paragraphs':paragraphs, 'links':[link('Texto consolidado del BOE',law_url+'#'+heading.parent['id'])]})
 assert len(units) == 49
+basic_references = {
+    'a6':[(10,'Funcionarios interinos')], 'a98':[(14,'Derechos individuales'),(15,'Derechos de ejercicio colectivo')],
+    'a128':[(39,'Órganos de representación'),(41,'Garantías y crédito horario')], 'a130':[(46,'Derecho de reunión')],
+    'a133':[(48,'Permisos'),(49,'Conciliación y otros permisos')], 'a134':[(50,'Vacaciones')],
+    'a137':[(52,'Deberes y código de conducta'),(53,'Principios éticos'),(54,'Principios de conducta')],
+}
+for unit in units:
+    unit['links'].extend(link(f'TREBEP · art. {number}, {description}',trebep_url+f'#a{number}') for number,description in basic_references.get(unit['id'],[]))
 
 
 def agreement(id, group, title, label, summary, paragraphs, links):
@@ -184,6 +192,10 @@ exams = {
  '297':exam('Cuerpo de Enfermería · A2','Conv. BOPA 23/12/2024 · 1.ª prueba',20,key_label='Plantilla definitiva'),
  '275':exam('Cuerpo Auxiliar · C2, estabilización','Conv. BOPA 29/12/2022 · prueba única · plantilla 20/03/2024',1,key_label='Plantilla definitiva'),
  '276':exam('Cuerpo Auxiliar · C2, discapacidad intelectual','Conv. BOPA 23/02/2022 · 2.ª parte · plantilla 18/12/2023',6,key_label='Plantilla definitiva'),
+ '265':exam('Cuerpo de Auxiliares · C2, modelo A','Conv. BOPA 26/07/2018 · 1.ª prueba · 2019',34),
+ '241':exam('Cuerpo Administrativo · C1, estabilización','Conv. BOPA 29/12/2022 · prueba única · 2024',1,key_label='Plantilla de respuestas ratificada el 29/02/2024'),
+ '280':exam('Cuerpo de Oficios Especiales · Conductor/a Mecánico/a, C2','Conv. BOPA 29/12/2022 · prueba única · 2024',1,key_label='Plantilla provisional (respuesta contrastada con normativa vigente)'),
+ '4':exam('Administrativo/a · personal laboral grupo C, estabilización','Conv. BOPA 29/12/2022 · prueba única · 2024',1,key_label='Plantilla de respuestas ratificada el 25/04/2024'),
 }
 by_id = {unit['id']:unit for unit in units}
 official = []
@@ -208,6 +220,14 @@ for e in dict.fromkeys(q['exam'] for q in official):
     info['keyUrl']=catalog[int(info.pop('keyId') or e)]['url']
     if e=='275':
         info['keyUrl']='https://sede.asturias.es/bopa/disposiciones/FICHEROSSAC/148/2022/244314/1e5725127e1e3629c1b6319bb6bacc3e2b64567f.pdf'
+    elif e=='241':
+        info['keyUrl']='https://sede.asturias.es/bopa/disposiciones/FICHEROSSAC/148/2022/244283/f5dbde7678a78d3ea2ee21fc0378e364c09c3cc1.pdf'
+        info['verificationUrl']='https://miprincipado.asturias.es/bopa/disposiciones/FICHEROSSAC/148/2022/244283/09384248e03783b114128858145ec313eb838cd7.pdf#page=28'
+    elif e=='280':
+        info['keyUrl']='https://sede.asturias.es/bopa/disposiciones/FICHEROSSAC/148/2022/244321/212c97da0bae3e47d7efcdc5f82df674a6d51b35.pdf'
+    elif e=='4':
+        info['keyUrl']='https://sede.asturias.es/bopa/disposiciones/FICHEROSSAC/148/2022/253606/e70cba7e2d8ad84ce88f6ee93c852ad035aa1d18.pdf'
+        info['verificationUrl']='https://miprincipado.asturias.es/bopa/disposiciones/FICHEROSSAC/148/2022/253606/57de635d1e4edfababd638319a22898d3cc16068.pdf#page=8'
     used_exams[e]=info
 assert len(official)==len({q['id'] for q in official})
 data={'groups':[dict(id=k,title=t,range=r) for k,t,r in groups], 'units':units, 'sources':sources, 'officialExams':used_exams,'officialQuestions':official,'ownQuestions':own}

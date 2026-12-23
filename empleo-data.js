@@ -107,6 +107,10 @@ const EMPLEO_DATA = {
         {
           "label": "Texto consolidado del BOE",
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-10348&tn=1#a6"
+        },
+        {
+          "label": "TREBEP · art. 10, Funcionarios interinos",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&tn=1#a10"
         }
       ]
     },
@@ -244,6 +248,14 @@ const EMPLEO_DATA = {
         {
           "label": "Texto consolidado del BOE",
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-10348&tn=1#a9-10"
+        },
+        {
+          "label": "TREBEP · art. 14, Derechos individuales",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&tn=1#a14"
+        },
+        {
+          "label": "TREBEP · art. 15, Derechos de ejercicio colectivo",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&tn=1#a15"
         }
       ]
     },
@@ -812,6 +824,14 @@ const EMPLEO_DATA = {
         {
           "label": "Texto consolidado del BOE",
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-10348&tn=1#a1-40"
+        },
+        {
+          "label": "TREBEP · art. 39, Órganos de representación",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&tn=1#a39"
+        },
+        {
+          "label": "TREBEP · art. 41, Garantías y crédito horario",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&tn=1#a41"
         }
       ]
     },
@@ -844,6 +864,10 @@ const EMPLEO_DATA = {
         {
           "label": "Texto consolidado del BOE",
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-10348&tn=1#a1-42"
+        },
+        {
+          "label": "TREBEP · art. 46, Derecho de reunión",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&tn=1#a46"
         }
       ]
     },
@@ -899,6 +923,14 @@ const EMPLEO_DATA = {
         {
           "label": "Texto consolidado del BOE",
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-10348&tn=1#a1-45"
+        },
+        {
+          "label": "TREBEP · art. 48, Permisos",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&tn=1#a48"
+        },
+        {
+          "label": "TREBEP · art. 49, Conciliación y otros permisos",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&tn=1#a49"
         }
       ]
     },
@@ -916,6 +948,10 @@ const EMPLEO_DATA = {
         {
           "label": "Texto consolidado del BOE",
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-10348&tn=1#a1-46"
+        },
+        {
+          "label": "TREBEP · art. 50, Vacaciones",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&tn=1#a50"
         }
       ]
     },
@@ -970,6 +1006,18 @@ const EMPLEO_DATA = {
         {
           "label": "Texto consolidado del BOE",
           "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-10348&tn=1#a1-49"
+        },
+        {
+          "label": "TREBEP · art. 52, Deberes y código de conducta",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&tn=1#a52"
+        },
+        {
+          "label": "TREBEP · art. 53, Principios éticos",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&tn=1#a53"
+        },
+        {
+          "label": "TREBEP · art. 54, Principios de conducta",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719&tn=1#a54"
         }
       ]
     },
@@ -1458,6 +1506,40 @@ const EMPLEO_DATA = {
       "keyLabel": "Plantilla definitiva",
       "url": "https://iaap.asturias.es/documents/150386/3138073/Examen+%2B+plantilla.pdf/11523505-6d7f-ce17-1612-ead1bd3257c2?t=1727768174284",
       "keyUrl": "https://iaap.asturias.es/documents/150386/3138073/Examen+%2B+plantilla.pdf/11523505-6d7f-ce17-1612-ead1bd3257c2?t=1727768174284"
+    },
+    "265": {
+      "name": "Cuerpo de Auxiliares · C2, modelo A",
+      "date": "Conv. BOPA 26/07/2018 · 1.ª prueba · 2019",
+      "keyPage": 34,
+      "keyLabel": "Plantilla oficial IAAP",
+      "url": "https://iaap.asturias.es/documents/150386/1346818/Primera+Prueba+Auxiliar+Administrativo+Turno+Libre+Examen+A.pdf/45dbcee0-f7ec-2ca7-197f-72875bbe5cbe?t=1639048735497",
+      "keyUrl": "https://iaap.asturias.es/documents/150386/1346818/Primera+Prueba+Auxiliar+Administrativo+Turno+Libre+Examen+A.pdf/45dbcee0-f7ec-2ca7-197f-72875bbe5cbe?t=1639048735497"
+    },
+    "241": {
+      "name": "Cuerpo Administrativo · C1, estabilización",
+      "date": "Conv. BOPA 29/12/2022 · prueba única · 2024",
+      "keyPage": 1,
+      "keyLabel": "Plantilla de respuestas ratificada el 29/02/2024",
+      "url": "https://iaap.asturias.es/documents/150386/3137941/administrativo.pdf/ab038c85-2f4d-be9c-b466-5f6b829456b3?t=1727767790410",
+      "keyUrl": "https://sede.asturias.es/bopa/disposiciones/FICHEROSSAC/148/2022/244283/f5dbde7678a78d3ea2ee21fc0378e364c09c3cc1.pdf",
+      "verificationUrl": "https://miprincipado.asturias.es/bopa/disposiciones/FICHEROSSAC/148/2022/244283/09384248e03783b114128858145ec313eb838cd7.pdf#page=28"
+    },
+    "280": {
+      "name": "Cuerpo de Oficios Especiales · Conductor/a Mecánico/a, C2",
+      "date": "Conv. BOPA 29/12/2022 · prueba única · 2024",
+      "keyPage": 1,
+      "keyLabel": "Plantilla provisional (respuesta contrastada con normativa vigente)",
+      "url": "https://iaap.asturias.es/documents/150386/3208720/PruebaUnicaConductorMec%C3%A1nico.pdf/41abe38b-084c-980a-edb3-01b53ae31796?t=1730823843907",
+      "keyUrl": "https://sede.asturias.es/bopa/disposiciones/FICHEROSSAC/148/2022/244321/212c97da0bae3e47d7efcdc5f82df674a6d51b35.pdf"
+    },
+    "4": {
+      "name": "Administrativo/a · personal laboral grupo C, estabilización",
+      "date": "Conv. BOPA 29/12/2022 · prueba única · 2024",
+      "keyPage": 1,
+      "keyLabel": "Plantilla de respuestas ratificada el 25/04/2024",
+      "url": "https://iaap.asturias.es/documents/150386/3138226/Examen+ADMINISTRATIVO+C-OPO+LABORALES+3+PLAZAS+T.L.pdf/4b869338-3f2a-5dff-bb4c-62e2f712b1a9?t=1727769316994",
+      "keyUrl": "https://sede.asturias.es/bopa/disposiciones/FICHEROSSAC/148/2022/253606/e70cba7e2d8ad84ce88f6ee93c852ad035aa1d18.pdf",
+      "verificationUrl": "https://miprincipado.asturias.es/bopa/disposiciones/FICHEROSSAC/148/2022/253606/57de635d1e4edfababd638319a22898d3cc16068.pdf#page=8"
     }
   },
   "officialQuestions": [
@@ -2268,6 +2350,390 @@ const EMPLEO_DATA = {
       "correct": 1,
       "reserve": false,
       "explanation": "Los arts. 101.2.b y 103 de la Ley 2/2023 vinculan la carrera vertical al ascenso mediante provisión de puestos y consolidación de grado personal."
+    },
+    {
+      "id": "iaap-265-8",
+      "exam": "265",
+      "number": 8,
+      "page": 5,
+      "ref": "a113",
+      "group": "retribuciones",
+      "question": "¿Qué conceptos integran exclusivamente las retribuciones básicas de un funcionario de carrera?",
+      "options": [
+        "Sueldo, trienios y carrera profesional",
+        "Sueldo, trienios, carrera y servicios extraordinarios",
+        "Sueldo y trienios",
+        "Sueldo, trienios, carrera y pagas extraordinarias"
+      ],
+      "correct": 2,
+      "reserve": false,
+      "explanation": "El artículo 113.1 de la Ley 2/2023 identifica exclusivamente el sueldo y los trienios. El resto de conceptos está regulado en los artículos 114 y 115."
+    },
+    {
+      "id": "iaap-265-9",
+      "exam": "265",
+      "number": 9,
+      "page": 5,
+      "ref": "a4",
+      "group": "clases",
+      "question": "¿Cómo se clasifican los empleados públicos conforme al art. 8.2 TREBEP?",
+      "options": [
+        "Funcionarios de carrera, interinos y personal laboral fijo, indefinido o temporal",
+        "Funcionarios de carrera e interinos",
+        "Funcionarios de carrera, interinos, laborales fijos, indefinidos o temporales y eventuales",
+        "Funcionarios de carrera, interinos, laborales indefinidos y eventuales"
+      ],
+      "correct": 2,
+      "reserve": false,
+      "explanation": "El mismo listado de cuatro clases y las tres modalidades laborales se recoge expresamente en el art. 4.2 de la Ley 2/2023 vigente."
+    },
+    {
+      "id": "iaap-265-71",
+      "exam": "265",
+      "number": 71,
+      "page": 27,
+      "ref": "vacaciones",
+      "group": "acuerdos",
+      "question": "Un funcionario sufre IT durante sus vacaciones de octubre y se reincorpora en febrero del año siguiente. Según las reglas autonómicas, ¿cómo disfrutará el período restante?",
+      "options": [
+        "Se interrumpe y lo disfrutará inmediatamente al reincorporarse, de manera ininterrumpida, salvo necesidades acreditadas del servicio",
+        "Se interrumpe y lo disfrutará en cualquier momento del año siguiente",
+        "Las vacaciones no se interrumpen",
+        "Ninguna de las anteriores"
+      ],
+      "correct": 0,
+      "reserve": false,
+      "explanation": "La cláusula 4.3 del Acuerdo de 2013 establece la interrupción y la regla de disfrute inmediato e ininterrumpido tras la reincorporación, salvo necesidades debidamente acreditadas."
+    },
+    {
+      "id": "iaap-265-72",
+      "exam": "265",
+      "number": 72,
+      "page": 27,
+      "ref": "permisos",
+      "group": "acuerdos",
+      "question": "Un funcionario con 22 años de antigüedad, ¿cuántos días adicionales por asuntos particulares tiene por antigüedad?",
+      "options": [
+        "Ninguno",
+        "Uno",
+        "Dos",
+        "Tres"
+      ],
+      "correct": 2,
+      "reserve": false,
+      "explanation": "Tiene siete trienios completos. La cláusula 6.1 modificada en 2016 concede dos días al sexto y otro por cada trienio desde el octavo."
+    },
+    {
+      "id": "iaap-265-73",
+      "exam": "265",
+      "number": 73,
+      "page": 27,
+      "ref": "vacaciones",
+      "group": "acuerdos",
+      "question": "Un funcionario con 22 años de antigüedad, ¿qué vacaciones le corresponden y cómo puede disfrutarlas?",
+      "options": [
+        "23 días, períodos mínimos de 5 y hasta 5 sueltos",
+        "24 días, períodos mínimos de 7 y hasta 5 sueltos",
+        "24 días, períodos mínimos de 5 y hasta 5 sueltos",
+        "22 días, períodos mínimos de 5 y hasta 5 sueltos"
+      ],
+      "correct": 2,
+      "reserve": false,
+      "explanation": "La cláusula 4.1 modificada en 2016 concede 24 días desde los veinte años. La regla de disfrute permite períodos de al menos cinco días hábiles consecutivos y hasta cinco días independientes."
+    },
+    {
+      "id": "iaap-265-74",
+      "exam": "265",
+      "number": 74,
+      "page": 29,
+      "ref": "permisos",
+      "group": "acuerdos",
+      "question": "La suegra de un funcionario sufre un accidente grave y es hospitalizada durante un viaje a Francia. Conforme a la mejora del Acuerdo de 2013, ¿cuántos días corresponden?",
+      "options": [
+        "Cuatro",
+        "Tres",
+        "Siete",
+        "Cinco"
+      ],
+      "correct": 2,
+      "reserve": false,
+      "explanation": "Es familiar de primer grado de afinidad y el hecho ha ocurrido fuera del territorio nacional. La cláusula 6.1.a prevé siete días hábiles en este supuesto. La regla estatal general vigente de cinco días por accidente grave/hospitalización del primer grado no impide aplicar la mejora autonómica."
+    },
+    {
+      "id": "iaap-265-77",
+      "exam": "265",
+      "number": 77,
+      "page": 29,
+      "ref": "a106",
+      "group": "carrera",
+      "question": "Un funcionario del Cuerpo Administrativo quiere promocionar al Cuerpo de Gestión. ¿Qué antigüedad mínima necesita en servicio activo?",
+      "options": [
+        "Dos años",
+        "Un año",
+        "Tres años",
+        "Cuatro años"
+      ],
+      "correct": 0,
+      "reserve": false,
+      "explanation": "El art. 106.2 de la Ley 2/2023 exige dos años de servicio activo en el subgrupo o grupo inferior, además de los requisitos de ingreso y las pruebas correspondientes."
+    },
+    {
+      "id": "iaap-265-78",
+      "exam": "265",
+      "number": 78,
+      "page": 29,
+      "ref": "sin-sueldo",
+      "group": "acuerdos",
+      "question": "Un funcionario necesita tratamiento rehabilitador de alcoholismo en régimen de internamiento en un centro habilitado. ¿A qué permiso puede acogerse?",
+      "options": [
+        "Permiso sin sueldo de hasta un año",
+        "Permiso retribuido de hasta un año",
+        "Permiso retribuido entre diez días y diez meses",
+        "Ninguna de las opciones"
+      ],
+      "correct": 0,
+      "reserve": false,
+      "explanation": "La cláusula 7.3.b del Acuerdo de 2013 permite permisos sin sueldo de hasta un año para tratamientos rehabilitadores de adicciones en centros habilitados o reconocidos por la Administración."
+    },
+    {
+      "id": "iaap-265-79",
+      "exam": "265",
+      "number": 79,
+      "page": 29,
+      "ref": "a128",
+      "group": "negociacion",
+      "question": "Un miembro de una Junta de Personal de una unidad electoral de 500 funcionarios, ¿qué crédito mensual de horas retribuidas tiene?",
+      "options": [
+        "35",
+        "40",
+        "30",
+        "20"
+      ],
+      "correct": 2,
+      "reserve": false,
+      "explanation": "El artículo 128 de la Ley 2/2023 remite el régimen de los órganos de representación a la normativa básica. El art. 41.1.d TREBEP concede treinta horas mensuales en unidades de 251 a 500 funcionarios."
+    },
+    {
+      "id": "iaap-265-81",
+      "exam": "265",
+      "number": 81,
+      "page": 30,
+      "ref": "a130",
+      "group": "negociacion",
+      "question": "Además de sindicatos, delegados y juntas de personal y comités de empresa, ¿qué porcentaje mínimo del colectivo convocado de empleados públicos está legitimado para convocar reunión?",
+      "options": [
+        "20 %",
+        "30 %",
+        "40 %",
+        "10 %"
+      ],
+      "correct": 2,
+      "reserve": true,
+      "explanation": "El art. 130 de la Ley 2/2023 remite a la legislación básica. El art. 46.1.d TREBEP fija el cuarenta por ciento del colectivo convocado."
+    },
+    {
+      "id": "iaap-241-27",
+      "exam": "241",
+      "number": 27,
+      "page": 6,
+      "ref": "a4",
+      "group": "clases",
+      "question": "¿Cómo se clasifican los empleados públicos según el TREBEP?",
+      "options": [
+        "Funcionarios de carrera e interinos y laborales fijos, indefinidos o temporales",
+        "Personal fijo y personal interino o temporal",
+        "Funcionarios de carrera e interinos, personal laboral fijo, indefinido o temporal y personal eventual"
+      ],
+      "correct": 2,
+      "reserve": false,
+      "explanation": "El artículo 4.2 de la Ley 2/2023 recoge esas cuatro clases. La opción A omite al eventual y la B no reproduce la clasificación legal."
+    },
+    {
+      "id": "iaap-241-28",
+      "exam": "241",
+      "number": 28,
+      "page": 7,
+      "ref": "a6",
+      "group": "clases",
+      "question": "¿En cuál de estas circunstancias procede el nombramiento interino?",
+      "options": [
+        "Exceso de tareas por un máximo de doce meses en dieciocho",
+        "Programa temporal de máximo tres años, ampliable hasta doce meses por ley de función pública",
+        "Sustitución transitoria de titulares por un máximo de dos años"
+      ],
+      "correct": 1,
+      "reserve": false,
+      "explanation": "El artículo 6 de la Ley 2/2023 permite programas de tres años con ampliación de doce meses bajo requisitos. La acumulación de tareas en TREBEP es de nueve meses dentro de dieciocho y la sustitución dura lo estrictamente necesario."
+    },
+    {
+      "id": "iaap-241-30",
+      "exam": "241",
+      "number": 30,
+      "page": 7,
+      "ref": "a98",
+      "group": "derechos",
+      "question": "¿Cuándo se ejerce el derecho a la formación continua y actualización permanente de conocimientos y capacidades del empleado público?",
+      "options": [
+        "Siempre dentro del horario laboral",
+        "Preferentemente fuera de la jornada laboral",
+        "Preferentemente en horario laboral"
+      ],
+      "correct": 2,
+      "reserve": false,
+      "explanation": "El artículo 98.1.g de la Ley 2/2023 reconoce ese derecho preferentemente en horario laboral, sin imponer que necesariamente sea siempre en él."
+    },
+    {
+      "id": "iaap-241-31",
+      "exam": "241",
+      "number": 31,
+      "page": 7,
+      "ref": "jornada-2019",
+      "group": "jornada",
+      "question": "En horario general, ¿cuál es la parte fija de obligada asistencia?",
+      "options": [
+        "8:00–15:00, sin perjuicio de flexibilidad de conciliación",
+        "9:00–14:00, sin posibilidad de flexibilidad",
+        "9:00–14:00, sin perjuicio de la flexibilidad de conciliación"
+      ],
+      "correct": 2,
+      "reserve": false,
+      "explanation": "La regla de cinco horas fijas entre 9:00 y 14:00 y su excepción de conciliación se recoge expresamente en la cláusula 2.1 del Acuerdo de 2019. El enunciado original citaba el Decreto 72/2013."
+    },
+    {
+      "id": "iaap-241-48",
+      "exam": "241",
+      "number": 48,
+      "page": 11,
+      "ref": "permisos",
+      "group": "acuerdos",
+      "question": "Una funcionaria traslada su domicilio de Gijón a Muros de Nalón. ¿Qué permiso le corresponde?",
+      "options": [
+        "Dos días",
+        "Un día",
+        "Tres días"
+      ],
+      "correct": 0,
+      "reserve": false,
+      "explanation": "La cláusula 6.1.b del Acuerdo de 2013 concede dos días por traslado con cambio de localidad de residencia."
+    },
+    {
+      "id": "iaap-241-49",
+      "exam": "241",
+      "number": 49,
+      "page": 11,
+      "ref": "reglas-permisos",
+      "group": "acuerdos",
+      "question": "Una funcionaria acaba de cumplir el sexto trienio y solicita acumular sus días adicionales de asuntos particulares a sus vacaciones autorizadas. ¿Qué procede en este supuesto?",
+      "options": [
+        "No puede acumularlos",
+        "Puede acumular los dos días adicionales a los que tiene derecho",
+        "Puede acumular los tres días adicionales a los que tiene derecho"
+      ],
+      "correct": 1,
+      "reserve": false,
+      "explanation": "La modificación de 2016 concede dos días adicionales al sexto trienio. La cláusula 8.1 permite acumular los asuntos particulares a las vacaciones, con las reglas de disfrute aplicables."
+    },
+    {
+      "id": "iaap-280-26",
+      "exam": "280",
+      "number": 26,
+      "page": 6,
+      "ref": "a9",
+      "group": "clases",
+      "question": "¿Cómo se establece el nombramiento y cese del personal eventual?",
+      "options": [
+        "Corresponden necesariamente a la autoridad asesorada",
+        "Son libres",
+        "Se rigen por igualdad, mérito y capacidad"
+      ],
+      "correct": 1,
+      "reserve": false,
+      "explanation": "El art. 9.4 de la Ley 2/2023 exige libertad de nombramiento y cese, publicación y cese con la autoridad a la que se presta confianza o asesoramiento."
+    },
+    {
+      "id": "iaap-280-28",
+      "exam": "280",
+      "number": 28,
+      "page": 6,
+      "ref": "permisos",
+      "group": "acuerdos",
+      "question": "¿Qué días adicionales de asuntos particulares tiene el personal al servicio del Principado según su antigüedad?",
+      "options": [
+        "Dos al sexto trienio y uno adicional por cada trienio desde el octavo",
+        "Uno al sexto trienio y dos por cada trienio desde el octavo",
+        "Dos al quinto trienio y uno por cada trienio desde el sexto"
+      ],
+      "correct": 0,
+      "reserve": false,
+      "explanation": "La cláusula 6.1 modificada en 2016 dispone dos días al cumplimiento del sexto trienio y un día adicional por cada trienio desde el octavo."
+    },
+    {
+      "id": "iaap-280-29",
+      "exam": "280",
+      "number": 29,
+      "page": 6,
+      "ref": "reglas-permisos",
+      "group": "acuerdos",
+      "question": "¿Qué órgano autoriza con carácter general el disfrute de asuntos particulares?",
+      "options": [
+        "Direcciones Generales",
+        "Secretarías Generales Técnicas",
+        "Jefaturas de Servicio"
+      ],
+      "correct": 1,
+      "reserve": false,
+      "explanation": "La cláusula 8.1 prevé autorización de la Secretaría General Técnica u órgano equivalente del organismo, previo informe de jefatura de servicio."
+    },
+    {
+      "id": "iaap-280-30",
+      "exam": "280",
+      "number": 30,
+      "page": 6,
+      "ref": "sin-sueldo",
+      "group": "acuerdos",
+      "question": "¿En qué condición se reconoce un permiso no retribuido de hasta tres meses anuales para asistir a cursos de perfeccionamiento profesional?",
+      "options": [
+        "Si la gestión del servicio y la organización del trabajo lo permiten",
+        "Siempre que se solicite",
+        "Siempre que se solicite y el superior lo autorice"
+      ],
+      "correct": 0,
+      "reserve": false,
+      "explanation": "La cláusula 7.6 del acuerdo prevé ese permiso con la condición material de que lo permitan la gestión del servicio y la organización del trabajo."
+    },
+    {
+      "id": "iaap-280-52",
+      "exam": "280",
+      "number": 52,
+      "page": 11,
+      "ref": "a137",
+      "group": "deberes",
+      "question": "¿Según qué principio debe ejercer sus atribuciones el personal empleado público conforme al art. 53 TREBEP?",
+      "options": [
+        "Dedicación al ciudadano",
+        "Dedicación al servicio público",
+        "Dedicación y exclusividad"
+      ],
+      "correct": 1,
+      "reserve": true,
+      "explanation": "El art. 137.2 de la Ley 2/2023 y el art. 53.11 TREBEP recogen la dedicación al servicio público como principio de actuación. Es la única opción que coincide con la formulación legal vigente."
+    },
+    {
+      "id": "iaap-4-35",
+      "exam": "4",
+      "number": 35,
+      "page": 7,
+      "ref": "a133",
+      "group": "tiempo",
+      "question": "Según la legislación básica, ¿qué permiso corresponde por intervención quirúrgica sin ingreso hospitalario que precise reposo domiciliario de un familiar de segundo grado de consanguinidad o afinidad?",
+      "options": [
+        "Tres días hábiles en la misma localidad y cinco en distinta localidad",
+        "Dos días hábiles en la misma localidad y cuatro en distinta localidad",
+        "Cuatro días hábiles"
+      ],
+      "correct": 2,
+      "reserve": false,
+      "explanation": "El artículo 133 de la Ley 2/2023 remite a la legislación básica de permisos. El art. 48.a TREBEP vigente concede cuatro días hábiles para accidente o enfermedad grave, hospitalización o intervención sin hospitalización con reposo de familiares de segundo grado, con independencia de la localidad."
     }
   ],
   "ownQuestions": [
